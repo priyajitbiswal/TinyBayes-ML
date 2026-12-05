@@ -19,8 +19,14 @@ TinyBayes-ML/
 │       ├── TinyBayes/                   # Original studio-background datasets
 │       └── PlantDoc/                    # Raw unsegregated field datasets
 │
+├── experiments/                         # Isolated raw-image Jacobi-DMR experiment outputs
+│   ├── spatial_histogram/               # 240-dim Spatial RGB results, weights & reports
+│   └── lbp_hog_spatial/                 # 859-dim Spatial RGB + LBP + HOG results & weights
+│
 ├── notebooks/                           # Jupyter disease evaluation notebooks
-│   ├── base_model_comparison.ipynb      # Handcrafted feature base model benchmark (No MobileNet)
+│   ├── base_model_comparison.ipynb      # 48-bin RGB base model benchmark (No MobileNet)
+│   ├── spatial_histogram_jacobi_experiment.ipynb # 240-dim Spatial RGB + Jacobi-DMR (No MobileNet)
+│   ├── lbp_hog_spatial_jacobi_experiment.ipynb   # 859-dim Spatial RGB + LBP + HOG + Jacobi-DMR
 │   ├── cocoa.ipynb                      # Cocoa benchmark (5 algorithms)
 │   ├── cotton.ipynb                     # Cotton benchmark (5 algorithms)
 │   ├── potato.ipynb                     # Potato benchmark (5 algorithms)
@@ -37,7 +43,6 @@ TinyBayes-ML/
 │       ├── crop_remedies.py             # 27-class agronomic remedies database
 │       ├── crop_remedies.json           # JSON export of remedies
 │       ├── merge_disease_coefficients.py# Merges notebook outputs + remedies into unified asset
-│       ├── benchmark_simple_cv_vs_mobilenet.py # Benchmarks handcrafted CV features vs MobileNetV3
 │       └── README.md
 │
 ├── CROP_DISEASE_REMEDIES.md             # Comprehensive 27-class agricultural remedies guide
@@ -165,40 +170,54 @@ Evaluated in [`notebooks/base_model_comparison.ipynb`](notebooks/base_model_comp
 
 | Crop | Model | Accuracy (%) | Train Time (s) | Pred Time (s) | RMSE (Probability Error) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **Potato** | **Jacobi-DMR** | **70.93%** | **0.0021 s** | **0.0003 s** | **0.3659** *(Lowest Linear Error)* |
-| | Linear SVM | 72.09% | 0.0420 s | 0.0131 s | 0.3697 |
-| | Ridge Classifier | 70.93% | 0.0093 s | 0.0008 s | 0.3852 |
-| | Logistic Regression | 68.02% | 0.0414 s | 0.0007 s | 0.3783 |
-| | Random Forest | 84.88% | 0.7467 s | 0.0262 s | 0.2743 |
-| **Tomato** | **Jacobi-DMR** | **43.90%** | **0.0025 s** | **0.0006 s** | **0.2976** *(Lowest Linear Error)* |
-| | Linear SVM | 45.03% | 0.4264 s | 0.1491 s | 0.3152 |
-| | Ridge Classifier | 43.71% | 0.0115 s | 0.0009 s | 0.3174 |
-| | Logistic Regression | 41.84% | 0.1766 s | 0.0011 s | 0.3030 |
-| | Random Forest | 69.04% | 2.2022 s | 0.0343 s | 0.2401 |
-| **Cotton** | **Jacobi-DMR** | **55.18%** | **0.0038 s** | **0.0008 s** | **0.2880** *(Lowest Linear Error)* |
-| | Linear SVM | 55.74% | 0.6135 s | 0.2700 s | 0.3000 |
-| | Ridge Classifier | 55.04% | 0.0122 s | 0.0010 s | 0.3208 |
-| | Logistic Regression | 52.94% | 0.2274 s | 0.0010 s | 0.2950 |
-| | Random Forest | 89.92% | 2.9708 s | 0.0428 s | 0.1703 |
-| **Rice** | **Jacobi-DMR** | **59.66%** | **0.0019 s** | **0.0003 s** | **0.3051** *(Lowest Linear Error)* |
-| | Linear SVM | 60.70% | 0.5321 s | 0.1788 s | 0.3149 |
-| | Ridge Classifier | 59.66% | 0.0073 s | 0.0005 s | 0.3451 |
-| | Logistic Regression | 58.62% | 0.1872 s | 0.0007 s | 0.3243 |
-| | Random Forest | 92.56% | 1.9852 s | 0.0251 s | 0.1828 |
-| **Cocoa** | **Jacobi-DMR** | **62.17%** | **0.0156 s** | **0.0008 s** | **0.4099** *(Beats SVM & Ridge)* |
-| | Linear SVM | 63.98% | 1.4073 s | 0.3457 s | 0.4132 |
-| | Ridge Classifier | 62.26% | 0.0242 s | 0.0016 s | 0.4117 |
-| | Logistic Regression | 63.35% | 0.2787 s | 0.0004 s | 0.3971 |
-| | Random Forest | 76.11% | 3.1525 s | 0.0520 s | 0.3464 |
+| **Potato** | **Jacobi-DMR** | **70.35%** | **0.0473 s** | **0.0005 s** | **0.3631** *(Lowest Linear Error)* |
+| | Linear SVM | 71.51% | 0.0404 s | 0.0122 s | 0.3699 |
+| | Ridge Classifier | 69.77% | 0.0243 s | 0.0019 s | 0.3788 |
+| | Logistic Regression | 69.77% | 0.0523 s | 0.0013 s | 0.3695 |
+| | Random Forest | 82.56% | 0.6915 s | 0.0507 s | 0.2927 |
+| **Tomato** | **Jacobi-DMR** | **45.78%** | **0.0399 s** | **0.0006 s** | **0.2938** *(Lowest Linear Error)* |
+| | Linear SVM | 47.65% | 0.2397 s | 0.0964 s | 0.3065 |
+| | Ridge Classifier | 45.78% | 0.0450 s | 0.0013 s | 0.3159 |
+| | Logistic Regression | 45.78% | 0.0987 s | 0.0015 s | 0.2989 |
+| | Random Forest | 68.48% | 1.5968 s | 0.0852 s | 0.2405 |
+| **Cotton** | **Jacobi-DMR** | **55.18%** | **0.0033 s** | **0.0007 s** | **0.2877** *(Lowest Linear Error)* |
+| | Linear SVM | 56.44% | 0.9428 s | 0.3790 s | 0.2978 |
+| | Ridge Classifier | 55.18% | 0.0165 s | 0.0037 s | 0.3205 |
+| | Logistic Regression | 53.64% | 0.5523 s | 0.0017 s | 0.2941 |
+| | Random Forest | 90.34% | 3.6707 s | 0.1111 s | 0.1719 |
+| **Rice** | **Jacobi-DMR** | **59.79%** | **0.0060 s** | **0.0011 s** | **0.3057** *(Lowest Linear Error)* |
+| | Linear SVM | 59.53% | 0.8120 s | 0.3183 s | 0.3177 |
+| | Ridge Classifier | 59.66% | 0.0115 s | 0.0015 s | 0.3451 |
+| | Logistic Regression | 58.22% | 0.6647 s | 0.0017 s | 0.3244 |
+| | Random Forest | 92.43% | 4.0271 s | 0.1218 s | 0.1804 |
+| **Cocoa** | **Jacobi-DMR** | **62.17%** | **0.0034 s** | **0.0007 s** | **0.4099** *(Beats SVM & Ridge)* |
+| | Linear SVM | 63.98% | 1.1315 s | 0.3608 s | 0.4132 |
+| | Ridge Classifier | 62.26% | 0.0164 s | 0.0022 s | 0.4117 |
+| | Logistic Regression | 63.35% | 0.3072 s | 0.0017 s | 0.3971 |
+| | Random Forest | 76.11% | 5.8859 s | 0.1180 s | 0.3464 |
 
 * **Empirical Takeaways**:
-  * **Outperforms Logistic Regression**: Jacobi-DMR consistently surpasses standard Logistic Regression on Potato (+2.91%), Tomato (+2.06%), Cotton (+2.24%), and Rice (+1.04%).
-  * **Superior Calibration**: Achieves the lowest RMSE probability error among all linear models across all 5 crops.
-  * **Inference Speed**: Predictions execute in **0.3 to 0.8 ms** ($400\times$ to $600\times$ faster than Linear SVM).
+  * **Competitive / Higher vs. Logistic Regression**: Jacobi-DMR outperforms Logistic Regression on Potato (+0.58%), Cotton (+1.54%), and Rice (+1.57%), ties on Tomato (45.78%), and beats all linear models on Rice (59.79%).
+  * **Superior Calibration**: Achieves the lowest RMSE probability error among all linear models across Potato, Tomato, Cotton, and Rice (and beats SVM/Ridge on Cocoa).
+  * **Inference Speed**: Predictions execute in **0.47 to 1.07 ms** (up to **~540×** faster than Linear SVM).
 
 ---
 
-### 4.4. Edge-AI Hardware Efficiency & Android Deployment Footprint
+### 4.4. Raw-Image Handcrafted Progression (No YOLO, No MobileNetV3)
+Isolated Jacobi-DMR experiments evaluating progressively richer handcrafted representations on the exact same stratified 80/20 splits ([`notebooks/spatial_histogram_jacobi_experiment.ipynb`](notebooks/spatial_histogram_jacobi_experiment.ipynb) and [`notebooks/lbp_hog_spatial_jacobi_experiment.ipynb`](notebooks/lbp_hog_spatial_jacobi_experiment.ipynb)):
+
+| Crop | 48-bin RGB | 240-dim Spatial RGB | **859-dim Spatial RGB + LBP + HOG** | MobileNetV3-Small + Jacobi | Fused-859 RMSE | Fused-859 Train (s) |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Potato** | 70.35% | 73.84% | **83.14%** | 85.47% | 0.3145 | 0.4938 s |
+| **Tomato** | 45.78% | 50.09% | **56.66%** | 76.17% | 0.2692 | 0.4752 s |
+| **Cotton** | 55.18% | 57.00% | **73.95%** | 94.82% | 0.2329 | 0.4994 s |
+| **Rice** | 59.79% | 64.62% | **72.45%** | 86.81% | 0.2571 | 0.5573 s |
+| **Cocoa** | 62.17% | 63.26% | **73.03%** | 82.71% | 0.3692 | 0.5084 s |
+| **Macro Avg** | **58.65%** | **61.76%** | **71.85%** | **85.20%** | **0.2886** | **0.5068 s** |
+
+---
+
+### 4.5. Edge-AI Hardware Efficiency & Android Deployment Footprint
 
 | Deployment Metric | Jacobi-DMR (Selected Edge Head) | Random Forest (100 Trees) | Linear SVM / Logistic Reg |
 | :--- | :---: | :---: | :---: |

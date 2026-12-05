@@ -11,7 +11,6 @@ pipelines/disease_classifier/
 ├── crop_remedies.py             # 27-class agricultural remedies dictionary
 ├── crop_remedies.json           # Machine-readable remedies export
 ├── merge_disease_coefficients.py# Merges notebook Jacobi weights + remedies into unified asset
-├── benchmark_simple_cv_vs_mobilenet.py # Benchmarks handcrafted CV features vs MobileNetV3
 └── README.md
 ```
 
@@ -27,6 +26,8 @@ pipelines/disease_classifier/
      - [`rice.ipynb`](../../notebooks/rice.ipynb) (6 classes, 3,829 images)
      - [`tomato.ipynb`](../../notebooks/tomato.ipynb) (8 classes, 2,662 images)
      - [`base_model_comparison.ipynb`](../../notebooks/base_model_comparison.ipynb) (Classical 48-bin RGB base model comparison across all 5 crops)
+     - [`spatial_histogram_jacobi_experiment.ipynb`](../../notebooks/spatial_histogram_jacobi_experiment.ipynb) (240-dim Spatial RGB + Jacobi-DMR, no MobileNetV3)
+     - [`lbp_hog_spatial_jacobi_experiment.ipynb`](../../notebooks/lbp_hog_spatial_jacobi_experiment.ipynb) (859-dim Spatial RGB + Uniform LBP + HOG + Jacobi-DMR, no MobileNetV3)
    - When executed, each notebook trains Jacobi-DMR alongside 4 standard baselines (Random Forest, Linear SVM, Ridge Classifier, Logistic Regression), calculates evaluation metrics, and saves the learned model coefficients to:
      `data/dataset/<crop>/run/jacobi_coefficients.json`
 

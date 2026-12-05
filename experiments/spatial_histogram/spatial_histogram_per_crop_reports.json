@@ -1,0 +1,517 @@
+{
+  "potato": {
+    "classes": [
+      "Early_Blight",
+      "Healthy",
+      "Late_Blight"
+    ],
+    "classification_report": {
+      "Early_Blight": {
+        "precision": 0.7702702702702703,
+        "recall": 0.7916666666666666,
+        "f1-score": 0.7808219178082192,
+        "support": 72.0
+      },
+      "Healthy": {
+        "precision": 0.696969696969697,
+        "recall": 0.7666666666666667,
+        "f1-score": 0.7301587301587301,
+        "support": 30.0
+      },
+      "Late_Blight": {
+        "precision": 0.7230769230769231,
+        "recall": 0.6714285714285714,
+        "f1-score": 0.6962962962962963,
+        "support": 70.0
+      },
+      "accuracy": 0.7383720930232558,
+      "macro avg": {
+        "precision": 0.7301056301056302,
+        "recall": 0.7432539682539683,
+        "f1-score": 0.7357589814210819,
+        "support": 172.0
+      },
+      "weighted avg": {
+        "precision": 0.7382786917670638,
+        "recall": 0.7383720930232558,
+        "f1-score": 0.7375853530679909,
+        "support": 172.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        57,
+        2,
+        13
+      ],
+      [
+        2,
+        23,
+        5
+      ],
+      [
+        15,
+        8,
+        47
+      ]
+    ]
+  },
+  "tomato": {
+    "classes": [
+      "Bacterial_Spot",
+      "Early_Blight",
+      "Healthy",
+      "Late_Blight",
+      "Leaf_Mold",
+      "Mosaic_Virus",
+      "Septoria_Spot",
+      "Yellow_Virus"
+    ],
+    "classification_report": {
+      "Bacterial_Spot": {
+        "precision": 0.5614035087719298,
+        "recall": 0.45714285714285713,
+        "f1-score": 0.5039370078740157,
+        "support": 70.0
+      },
+      "Early_Blight": {
+        "precision": 0.3333333333333333,
+        "recall": 0.2153846153846154,
+        "f1-score": 0.2616822429906542,
+        "support": 65.0
+      },
+      "Healthy": {
+        "precision": 0.6666666666666666,
+        "recall": 0.7868852459016393,
+        "f1-score": 0.7218045112781954,
+        "support": 61.0
+      },
+      "Late_Blight": {
+        "precision": 0.42424242424242425,
+        "recall": 0.4,
+        "f1-score": 0.4117647058823529,
+        "support": 70.0
+      },
+      "Leaf_Mold": {
+        "precision": 0.54,
+        "recall": 0.40298507462686567,
+        "f1-score": 0.46153846153846156,
+        "support": 67.0
+      },
+      "Mosaic_Virus": {
+        "precision": 0.5753424657534246,
+        "recall": 0.711864406779661,
+        "f1-score": 0.6363636363636364,
+        "support": 59.0
+      },
+      "Septoria_Spot": {
+        "precision": 0.44565217391304346,
+        "recall": 0.5324675324675324,
+        "f1-score": 0.48520710059171596,
+        "support": 77.0
+      },
+      "Yellow_Virus": {
+        "precision": 0.43209876543209874,
+        "recall": 0.546875,
+        "f1-score": 0.4827586206896552,
+        "support": 64.0
+      },
+      "accuracy": 0.50093808630394,
+      "macro avg": {
+        "precision": 0.4973424172641151,
+        "recall": 0.5067005915378964,
+        "f1-score": 0.4956320359010859,
+        "support": 533.0
+      },
+      "weighted avg": {
+        "precision": 0.4942275656711986,
+        "recall": 0.50093808630394,
+        "f1-score": 0.4913031348659283,
+        "support": 533.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        5,
+        5,
+        5,
+        2,
+        5,
+        7,
+        9
+      ],
+      [
+        7,
+        14,
+        2,
+        13,
+        4,
+        4,
+        15,
+        6
+      ],
+      [
+        0,
+        1,
+        48,
+        1,
+        4,
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        12,
+        5,
+        28,
+        2,
+        3,
+        10,
+        10
+      ],
+      [
+        7,
+        4,
+        3,
+        6,
+        27,
+        7,
+        9,
+        4
+      ],
+      [
+        4,
+        0,
+        0,
+        3,
+        5,
+        42,
+        2,
+        3
+      ],
+      [
+        2,
+        4,
+        4,
+        4,
+        4,
+        8,
+        41,
+        10
+      ],
+      [
+        5,
+        2,
+        5,
+        6,
+        2,
+        4,
+        5,
+        35
+      ]
+    ]
+  },
+  "cotton": {
+    "classes": [
+      "Bacterial_Blight",
+      "Curl_Virus",
+      "Fussarium_Wilt",
+      "Healthy",
+      "Leaf_Hopper_Jassids",
+      "Leaf_Redding",
+      "Leaf_Variegation"
+    ],
+    "classification_report": {
+      "Bacterial_Blight": {
+        "precision": 0.475177304964539,
+        "recall": 0.4785714285714286,
+        "f1-score": 0.47686832740213525,
+        "support": 140.0
+      },
+      "Curl_Virus": {
+        "precision": 0.526595744680851,
+        "recall": 0.5823529411764706,
+        "f1-score": 0.553072625698324,
+        "support": 170.0
+      },
+      "Fussarium_Wilt": {
+        "precision": 0.7058823529411765,
+        "recall": 0.7142857142857143,
+        "f1-score": 0.7100591715976331,
+        "support": 84.0
+      },
+      "Healthy": {
+        "precision": 0.5359477124183006,
+        "recall": 0.6029411764705882,
+        "f1-score": 0.5674740484429066,
+        "support": 136.0
+      },
+      "Leaf_Hopper_Jassids": {
+        "precision": 0.7777777777777778,
+        "recall": 0.15555555555555556,
+        "f1-score": 0.25925925925925924,
+        "support": 45.0
+      },
+      "Leaf_Redding": {
+        "precision": 0.6616541353383458,
+        "recall": 0.7586206896551724,
+        "f1-score": 0.7068273092369478,
+        "support": 116.0
+      },
+      "Leaf_Variegation": {
+        "precision": 0.8,
+        "recall": 0.17391304347826086,
+        "f1-score": 0.2857142857142857,
+        "support": 23.0
+      },
+      "accuracy": 0.5700280112044818,
+      "macro avg": {
+        "precision": 0.6404335754458559,
+        "recall": 0.49517722131331293,
+        "f1-score": 0.5084678610502131,
+        "support": 714.0
+      },
+      "weighted avg": {
+        "precision": 0.5859677668431035,
+        "recall": 0.5700280112044818,
+        "f1-score": 0.5571924598277754,
+        "support": 714.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        67,
+        35,
+        9,
+        19,
+        2,
+        8,
+        0
+      ],
+      [
+        33,
+        99,
+        4,
+        27,
+        0,
+        7,
+        0
+      ],
+      [
+        2,
+        6,
+        60,
+        1,
+        0,
+        15,
+        0
+      ],
+      [
+        16,
+        33,
+        1,
+        82,
+        0,
+        4,
+        0
+      ],
+      [
+        9,
+        5,
+        1,
+        15,
+        7,
+        7,
+        1
+      ],
+      [
+        12,
+        8,
+        6,
+        2,
+        0,
+        88,
+        0
+      ],
+      [
+        2,
+        2,
+        4,
+        7,
+        0,
+        4,
+        4
+      ]
+    ]
+  },
+  "rice": {
+    "classes": [
+      "Bacterial_Leaf_Blight",
+      "Brown_Spot",
+      "Healthy",
+      "Leaf_Blast",
+      "Leaf_Scald",
+      "Sheath_Blight"
+    ],
+    "classification_report": {
+      "Bacterial_Leaf_Blight": {
+        "precision": 0.5673758865248227,
+        "recall": 0.6299212598425197,
+        "f1-score": 0.5970149253731343,
+        "support": 127.0
+      },
+      "Brown_Spot": {
+        "precision": 0.7419354838709677,
+        "recall": 0.5348837209302325,
+        "f1-score": 0.6216216216216216,
+        "support": 129.0
+      },
+      "Healthy": {
+        "precision": 0.7894736842105263,
+        "recall": 0.916030534351145,
+        "f1-score": 0.8480565371024735,
+        "support": 131.0
+      },
+      "Leaf_Blast": {
+        "precision": 0.6724137931034483,
+        "recall": 0.6141732283464567,
+        "f1-score": 0.6419753086419753,
+        "support": 127.0
+      },
+      "Leaf_Scald": {
+        "precision": 0.5494505494505495,
+        "recall": 0.3968253968253968,
+        "f1-score": 0.4608294930875576,
+        "support": 126.0
+      },
+      "Sheath_Blight": {
+        "precision": 0.5664739884393064,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6555183946488294,
+        "support": 126.0
+      },
+      "accuracy": 0.6462140992167101,
+      "macro avg": {
+        "precision": 0.647853897599937,
+        "recall": 0.6449353196789213,
+        "f1-score": 0.6375027134125987,
+        "support": 766.0
+      },
+      "weighted avg": {
+        "precision": 0.6490737743313917,
+        "recall": 0.6462140992167101,
+        "f1-score": 0.6387678709194738,
+        "support": 766.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        80,
+        3,
+        2,
+        13,
+        7,
+        22
+      ],
+      [
+        11,
+        69,
+        16,
+        11,
+        8,
+        14
+      ],
+      [
+        2,
+        4,
+        120,
+        0,
+        3,
+        2
+      ],
+      [
+        7,
+        10,
+        1,
+        78,
+        15,
+        16
+      ],
+      [
+        34,
+        5,
+        6,
+        10,
+        50,
+        21
+      ],
+      [
+        7,
+        2,
+        7,
+        4,
+        8,
+        98
+      ]
+    ]
+  },
+  "cocoa": {
+    "classes": [
+      "anthracnose",
+      "cssvd",
+      "healthy"
+    ],
+    "classification_report": {
+      "anthracnose": {
+        "precision": 0.6068111455108359,
+        "recall": 0.6261980830670927,
+        "f1-score": 0.6163522012578616,
+        "support": 313.0
+      },
+      "cssvd": {
+        "precision": 0.7357630979498861,
+        "recall": 0.7209821428571429,
+        "f1-score": 0.7282976324689966,
+        "support": 448.0
+      },
+      "healthy": {
+        "precision": 0.5247813411078717,
+        "recall": 0.5232558139534884,
+        "f1-score": 0.5240174672489083,
+        "support": 344.0
+      },
+      "accuracy": 0.632579185520362,
+      "macro avg": {
+        "precision": 0.6224518615228646,
+        "recall": 0.6234786799592413,
+        "f1-score": 0.6228891003252555,
+        "support": 1105.0
+      },
+      "weighted avg": {
+        "precision": 0.6335552377986865,
+        "recall": 0.632579185520362,
+        "f1-score": 0.6329932914691816,
+        "support": 1105.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        196,
+        34,
+        83
+      ],
+      [
+        45,
+        323,
+        80
+      ],
+      [
+        82,
+        82,
+        180
+      ]
+    ]
+  }
+}

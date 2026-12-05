@@ -87,6 +87,8 @@ TinyBayes-ML/data/
 
 Standalone evaluation notebooks reside in [`notebooks/`](notebooks):
 * [`base_model_comparison.ipynb`](notebooks/base_model_comparison.ipynb): Full image handcrafted color feature base model benchmark (No MobileNet) across all 5 crops.
+* [`spatial_histogram_jacobi_experiment.ipynb`](notebooks/spatial_histogram_jacobi_experiment.ipynb): 240-dim masked Spatial RGB + Jacobi-DMR experiment (No MobileNet, outputs in `experiments/spatial_histogram/`).
+* [`lbp_hog_spatial_jacobi_experiment.ipynb`](notebooks/lbp_hog_spatial_jacobi_experiment.ipynb): 859-dim Spatial RGB + Uniform LBP + HOG + `MinMaxScaler` + Jacobi-DMR experiment (No MobileNet, outputs in `experiments/lbp_hog_spatial/`).
 * [`cocoa.ipynb`](notebooks/cocoa.ipynb)
 * [`cotton.ipynb`](notebooks/cotton.ipynb)
 * [`potato.ipynb`](notebooks/potato.ipynb)
@@ -130,9 +132,6 @@ Standalone evaluation notebooks reside in [`notebooks/`](notebooks):
        "tomato": { ... }
      }
      ```
-
-4. **Feature Extraction Benchmark Pipeline**:
-   * [`benchmark_simple_cv_vs_mobilenet.py`](pipelines/disease_classifier/benchmark_simple_cv_vs_mobilenet.py): Directly compares classical handcrafted computer vision features (48-bin RGB histograms, HSV, spatial thumbnails, gradients) against MobileNetV3 deep embeddings across all crops, generating empirical drop analyses.
 
 ---
 
