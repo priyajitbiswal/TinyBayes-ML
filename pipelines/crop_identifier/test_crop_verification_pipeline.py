@@ -27,7 +27,7 @@ with open(CROP_IDENTIFIER_JSON, "r", encoding="utf-8") as f:
     crop_coefficients = {k: np.array(v, dtype=np.float32) for k, v in json.load(f).items()}
 
 # Load unified disease models
-UNIFIED_MODELS_PATH = os.path.join(PROJECT_ROOT, "data", "jacobi_coefficients.json")
+UNIFIED_MODELS_PATH = os.path.join(PROJECT_ROOT, "pipelines", "disease_classifier", "jacobi_coefficients.json")
 if not os.path.exists(UNIFIED_MODELS_PATH):
     UNIFIED_MODELS_PATH = os.path.join(ASSETS_MODELS, "jacobi_coefficients.json")
 

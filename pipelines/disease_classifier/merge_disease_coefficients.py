@@ -4,7 +4,7 @@ Merge Disease Coefficients and Remedies Pipeline
 Merges individual crop coefficients (generated from manual notebook runs or trained runs)
 with comprehensive agricultural remedies into:
 1. That ONE single unified coefficients file containing all 5 crops and remedies:
-   - TinyBayes-ML/data/jacobi_coefficients.json
+   - TinyBayes-ML/pipelines/disease_classifier/jacobi_coefficients.json
    - TinyBayes-App/app/src/main/assets/models/jacobi_coefficients.json
 2. Per-crop coefficients files with embedded remedies:
    - TinyBayes-App/app/src/main/assets/models/<crop>/jacobi_coefficients.json
@@ -90,7 +90,7 @@ def merge_coefficients_and_remedies():
 
 
     # Write unified JSON in TinyBayes-ML
-    ml_unified_path = os.path.join(PROJECT_ROOT, "data", "jacobi_coefficients.json")
+    ml_unified_path = os.path.join(PROJECT_ROOT, "pipelines", "disease_classifier", "jacobi_coefficients.json")
     os.makedirs(os.path.dirname(ml_unified_path), exist_ok=True)
     with open(ml_unified_path, "w", encoding="utf-8") as f:
         json.dump(unified_coefficients, f, indent=2, ensure_ascii=False)

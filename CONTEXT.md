@@ -62,7 +62,6 @@ TinyBayes-ML/data/
 ├── archive/                     # UNTOUCHED, pure original archive datasets
 │   ├── TinyBayes/               # 22,166 images (Original paper benchmarks)
 │   └── PlantDoc/                # 6,406 images (Real in-field mobile camera photos)
-└── jacobi_coefficients.json     # Single unified merged model output (479 KB)
 ```
 
 ### Active Dataset Class Counts ([`data/dataset/`](data/dataset))
@@ -115,7 +114,7 @@ Standalone evaluation notebooks reside in [`notebooks/`](notebooks):
 3. **[`merge_disease_coefficients.py`](pipelines/disease_classifier/merge_disease_coefficients.py)**:
    * Merges individual notebook outputs from `data/dataset/<crop>/run/jacobi_coefficients.json` with `crop_remedies.json`.
    * **Outputs exactly ONE unified file**:
-     * `TinyBayes-ML/data/jacobi_coefficients.json`
+     * `TinyBayes-ML/pipelines/disease_classifier/jacobi_coefficients.json`
      * `TinyBayes-App/app/src/main/assets/models/jacobi_coefficients.json`
    * **Schema**:
      ```json
@@ -161,7 +160,7 @@ Located in [`pipelines/crop_identifier/`](pipelines/crop_identifier):
      ```powershell
      python pipelines/disease_classifier/merge_disease_coefficients.py
      ```
-   * This automatically updates both `data/jacobi_coefficients.json` and the Android app's assets.
+   * This automatically updates both `pipelines/disease_classifier/jacobi_coefficients.json` and the Android app's assets.
 3. To retrain the crop identifier gatekeeper:
    * Run:
      ```powershell
