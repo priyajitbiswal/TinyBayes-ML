@@ -1,0 +1,1243 @@
+{
+  "metadata": {
+    "crop": "rice",
+    "class_names": [
+      "Bacterial_Leaf_Blight",
+      "Brown_Spot",
+      "Healthy",
+      "Leaf_Blast",
+      "Leaf_Scald",
+      "Sheath_Blight"
+    ],
+    "train_count": 3063,
+    "val_count": 766,
+    "ft_train_count": 2756,
+    "ft_dev_count": 307,
+    "pair_overlap": 0,
+    "filename_only_collisions": 96,
+    "epochs": 5,
+    "best_epoch": 5,
+    "best_dev_accuracy": 0.9218241042345277,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "finetune_total_time_s": 662.8978939056396,
+    "checkpoint_size_bytes": 6233019,
+    "checkpoint_size_mb": 5.944270133972168
+  },
+  "finetuned_softmax_head": {
+    "accuracy": 0.933420365535248,
+    "macro_precision": 0.9342246750368658,
+    "macro_recall": 0.9331570642402762,
+    "macro_f1": 0.9334028729644163,
+    "rmse": 0.12934032448210817,
+    "train_time_s": 662.8978939056396,
+    "val_pred_time_s": 8.40370225906372,
+    "classification_report": {
+      "Bacterial_Leaf_Blight": {
+        "precision": 0.905511811023622,
+        "recall": 0.905511811023622,
+        "f1-score": 0.905511811023622,
+        "support": 127.0
+      },
+      "Brown_Spot": {
+        "precision": 0.9302325581395349,
+        "recall": 0.9302325581395349,
+        "f1-score": 0.9302325581395349,
+        "support": 129.0
+      },
+      "Healthy": {
+        "precision": 0.9626865671641791,
+        "recall": 0.9847328244274809,
+        "f1-score": 0.9735849056603774,
+        "support": 131.0
+      },
+      "Leaf_Blast": {
+        "precision": 0.8992248062015504,
+        "recall": 0.9133858267716536,
+        "f1-score": 0.90625,
+        "support": 127.0
+      },
+      "Leaf_Scald": {
+        "precision": 0.9076923076923077,
+        "recall": 0.9365079365079365,
+        "f1-score": 0.921875,
+        "support": 126.0
+      },
+      "Sheath_Blight": {
+        "precision": 1.0,
+        "recall": 0.9285714285714286,
+        "f1-score": 0.9629629629629629,
+        "support": 126.0
+      },
+      "accuracy": 0.933420365535248,
+      "macro avg": {
+        "precision": 0.9342246750368658,
+        "recall": 0.9331570642402762,
+        "f1-score": 0.9334028729644163,
+        "support": 766.0
+      },
+      "weighted avg": {
+        "precision": 0.9343116468085315,
+        "recall": 0.933420365535248,
+        "f1-score": 0.9335808824736851,
+        "support": 766.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        115,
+        1,
+        0,
+        7,
+        4,
+        0
+      ],
+      [
+        1,
+        120,
+        4,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        2,
+        129,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        2,
+        0,
+        116,
+        3,
+        0
+      ],
+      [
+        2,
+        4,
+        0,
+        2,
+        118,
+        0
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        3,
+        117
+      ]
+    ]
+  },
+  "default_frozen_classifiers": {
+    "Jacobi-DMR": {
+      "accuracy": 0.8681462140992167,
+      "macro_precision": 0.8704485033882593,
+      "macro_recall": 0.8679105544672766,
+      "macro_f1": 0.8677711722432327,
+      "rmse": 0.1812154354964383,
+      "train_time_s": 2.1898255348205566,
+      "val_pred_time_s": 0.0030281543731689453,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.7872340425531915,
+          "recall": 0.8740157480314961,
+          "f1-score": 0.8283582089552238,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.918918918918919,
+          "recall": 0.7906976744186046,
+          "f1-score": 0.85,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9124087591240876,
+          "recall": 0.9541984732824428,
+          "f1-score": 0.9328358208955224,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.816793893129771,
+          "recall": 0.84251968503937,
+          "f1-score": 0.8294573643410853,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.8739495798319328,
+          "recall": 0.8253968253968254,
+          "f1-score": 0.8489795918367347,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.9133858267716536,
+          "recall": 0.9206349206349206,
+          "f1-score": 0.9169960474308301,
+          "support": 126.0
+        },
+        "accuracy": 0.8681462140992167,
+        "macro avg": {
+          "precision": 0.8704485033882593,
+          "recall": 0.8679105544672766,
+          "f1-score": 0.8677711722432327,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.8707335470621204,
+          "recall": 0.8681462140992167,
+          "f1-score": 0.8680248053442008,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          111,
+          2,
+          0,
+          10,
+          4,
+          0
+        ],
+        [
+          5,
+          102,
+          10,
+          6,
+          3,
+          3
+        ],
+        [
+          0,
+          2,
+          125,
+          2,
+          1,
+          1
+        ],
+        [
+          8,
+          3,
+          1,
+          107,
+          4,
+          4
+        ],
+        [
+          13,
+          1,
+          1,
+          4,
+          104,
+          3
+        ],
+        [
+          4,
+          1,
+          0,
+          2,
+          3,
+          116
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.8772845953002611,
+      "macro_precision": 0.8780519435030861,
+      "macro_recall": 0.8767639195849085,
+      "macro_f1": 0.8768397744162567,
+      "rmse": 0.21844423072845723,
+      "train_time_s": 4.6954429149627686,
+      "val_pred_time_s": 3.7434399127960205,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.781021897810219,
+          "recall": 0.84251968503937,
+          "f1-score": 0.8106060606060606,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9327731092436975,
+          "recall": 0.8604651162790697,
+          "f1-score": 0.8951612903225806,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9485294117647058,
+          "recall": 0.9847328244274809,
+          "f1-score": 0.9662921348314607,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.8524590163934426,
+          "recall": 0.8188976377952756,
+          "f1-score": 0.8353413654618473,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.8629032258064516,
+          "recall": 0.8492063492063492,
+          "f1-score": 0.856,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.890625,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.8976377952755905,
+          "support": 126.0
+        },
+        "accuracy": 0.8772845953002611,
+        "macro avg": {
+          "precision": 0.8780519435030861,
+          "recall": 0.8767639195849085,
+          "f1-score": 0.8768397744162567,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.8785662096463335,
+          "recall": 0.8772845953002611,
+          "f1-score": 0.877354779934573,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          107,
+          0,
+          0,
+          12,
+          5,
+          3
+        ],
+        [
+          4,
+          111,
+          6,
+          2,
+          3,
+          3
+        ],
+        [
+          0,
+          1,
+          129,
+          0,
+          0,
+          1
+        ],
+        [
+          8,
+          2,
+          0,
+          104,
+          6,
+          7
+        ],
+        [
+          13,
+          3,
+          0,
+          3,
+          107,
+          0
+        ],
+        [
+          5,
+          2,
+          1,
+          1,
+          3,
+          114
+        ]
+      ]
+    },
+    "Ridge Classifier": {
+      "accuracy": 0.8694516971279374,
+      "macro_precision": 0.8709518855789385,
+      "macro_recall": 0.869243721154774,
+      "macro_f1": 0.8689692314390628,
+      "rmse": 0.27345472574999996,
+      "train_time_s": 0.11995863914489746,
+      "val_pred_time_s": 0.005997419357299805,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.8029197080291971,
+          "recall": 0.8661417322834646,
+          "f1-score": 0.8333333333333334,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9107142857142857,
+          "recall": 0.7906976744186046,
+          "f1-score": 0.8464730290456431,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9124087591240876,
+          "recall": 0.9541984732824428,
+          "f1-score": 0.9328358208955224,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.8106060606060606,
+          "recall": 0.84251968503937,
+          "f1-score": 0.8262548262548263,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.875,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8536585365853658,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.9140625,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9212598425196851,
+          "support": 126.0
+        },
+        "accuracy": 0.8694516971279374,
+        "macro avg": {
+          "precision": 0.8709518855789385,
+          "recall": 0.869243721154774,
+          "f1-score": 0.8689692314390628,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.8712106239152428,
+          "recall": 0.8694516971279374,
+          "f1-score": 0.8691957249597051,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          110,
+          3,
+          0,
+          10,
+          4,
+          0
+        ],
+        [
+          4,
+          102,
+          10,
+          7,
+          3,
+          3
+        ],
+        [
+          0,
+          2,
+          125,
+          2,
+          1,
+          1
+        ],
+        [
+          8,
+          3,
+          1,
+          107,
+          4,
+          4
+        ],
+        [
+          12,
+          1,
+          1,
+          4,
+          105,
+          3
+        ],
+        [
+          3,
+          1,
+          0,
+          2,
+          3,
+          117
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8890339425587467,
+      "macro_precision": 0.8909175638084048,
+      "macro_recall": 0.8886975054060606,
+      "macro_f1": 0.8886558625656665,
+      "rmse": 0.16878799994913626,
+      "train_time_s": 20.613170623779297,
+      "val_pred_time_s": 0.004025459289550781,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.8432835820895522,
+          "recall": 0.889763779527559,
+          "f1-score": 0.8659003831417624,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9636363636363636,
+          "recall": 0.8217054263565892,
+          "f1-score": 0.8870292887029289,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9626865671641791,
+          "recall": 0.9847328244274809,
+          "f1-score": 0.9735849056603774,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.8270676691729323,
+          "recall": 0.8661417322834646,
+          "f1-score": 0.8461538461538461,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.8503937007874016,
+          "recall": 0.8571428571428571,
+          "f1-score": 0.8537549407114624,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.8984375,
+          "recall": 0.9126984126984127,
+          "f1-score": 0.905511811023622,
+          "support": 126.0
+        },
+        "accuracy": 0.8890339425587467,
+        "macro avg": {
+          "precision": 0.8909175638084048,
+          "recall": 0.8886975054060606,
+          "f1-score": 0.8886558625656665,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.891525289056327,
+          "recall": 0.8890339425587467,
+          "f1-score": 0.8891186667406661,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          113,
+          0,
+          0,
+          9,
+          5,
+          0
+        ],
+        [
+          3,
+          106,
+          4,
+          6,
+          5,
+          5
+        ],
+        [
+          0,
+          1,
+          129,
+          0,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          0,
+          110,
+          4,
+          5
+        ],
+        [
+          7,
+          2,
+          0,
+          6,
+          108,
+          3
+        ],
+        [
+          4,
+          0,
+          1,
+          2,
+          4,
+          115
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.8433420365535248,
+      "macro_precision": 0.8449231678196552,
+      "macro_recall": 0.8426891746230402,
+      "macro_f1": 0.8425234165594482,
+      "rmse": 0.2512609626790552,
+      "train_time_s": 11.818845748901367,
+      "val_pred_time_s": 0.13329076766967773,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.7535211267605634,
+          "recall": 0.84251968503937,
+          "f1-score": 0.7955390334572491,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.875,
+          "recall": 0.813953488372093,
+          "f1-score": 0.8433734939759037,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9136690647482014,
+          "recall": 0.9694656488549618,
+          "f1-score": 0.9407407407407408,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.8938053097345132,
+          "recall": 0.7952755905511811,
+          "f1-score": 0.8416666666666667,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.7950819672131147,
+          "recall": 0.7698412698412699,
+          "f1-score": 0.782258064516129,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.8384615384615385,
+          "recall": 0.8650793650793651,
+          "f1-score": 0.8515625,
+          "support": 126.0
+        },
+        "accuracy": 0.8433420365535248,
+        "macro avg": {
+          "precision": 0.8449231678196552,
+          "recall": 0.8426891746230402,
+          "f1-score": 0.8425234165594482,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.845434186203519,
+          "recall": 0.8433420365535248,
+          "f1-score": 0.8431053953063944,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          107,
+          1,
+          1,
+          8,
+          6,
+          4
+        ],
+        [
+          3,
+          105,
+          3,
+          1,
+          11,
+          6
+        ],
+        [
+          0,
+          3,
+          127,
+          0,
+          1,
+          0
+        ],
+        [
+          11,
+          3,
+          1,
+          101,
+          5,
+          6
+        ],
+        [
+          16,
+          4,
+          2,
+          2,
+          97,
+          5
+        ],
+        [
+          5,
+          4,
+          5,
+          1,
+          2,
+          109
+        ]
+      ]
+    }
+  },
+  "finetuned_classifiers": {
+    "Jacobi-DMR": {
+      "accuracy": 0.933420365535248,
+      "macro_precision": 0.9335836617086617,
+      "macro_recall": 0.9330856099937624,
+      "macro_f1": 0.9331936848562767,
+      "rmse": 0.12468818587423111,
+      "train_time_s": 1.6803789138793945,
+      "val_pred_time_s": 0.001451730728149414,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.8968253968253969,
+          "recall": 0.889763779527559,
+          "f1-score": 0.8932806324110671,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9461538461538461,
+          "recall": 0.9534883720930233,
+          "f1-score": 0.9498069498069498,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9772727272727273,
+          "recall": 0.9847328244274809,
+          "f1-score": 0.9809885931558935,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.90625,
+          "recall": 0.9133858267716536,
+          "f1-score": 0.9098039215686274,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.9,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9140625,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.975,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9512195121951219,
+          "support": 126.0
+        },
+        "accuracy": 0.933420365535248,
+        "macro avg": {
+          "precision": 0.9335836617086617,
+          "recall": 0.9330856099937624,
+          "f1-score": 0.9331936848562767,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.9338343979417739,
+          "recall": 0.933420365535248,
+          "f1-score": 0.9334880863192235,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          113,
+          1,
+          0,
+          7,
+          5,
+          1
+        ],
+        [
+          1,
+          123,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          129,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          116,
+          4,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          3,
+          117,
+          1
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          1,
+          117
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.9490861618798956,
+      "macro_precision": 0.9497425914163683,
+      "macro_recall": 0.9488637818876109,
+      "macro_f1": 0.9490828623567092,
+      "rmse": 0.18545563228244008,
+      "train_time_s": 1.7087037563323975,
+      "val_pred_time_s": 1.5575311183929443,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.9022556390977443,
+          "recall": 0.9448818897637795,
+          "f1-score": 0.9230769230769231,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9538461538461539,
+          "recall": 0.9612403100775194,
+          "f1-score": 0.9575289575289575,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9846153846153847,
+          "recall": 0.9770992366412213,
+          "f1-score": 0.9808429118773946,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.9448818897637795,
+          "recall": 0.9448818897637795,
+          "f1-score": 0.9448818897637795,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.9212598425196851,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.924901185770751,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.9915966386554622,
+          "recall": 0.9365079365079365,
+          "f1-score": 0.963265306122449,
+          "support": 126.0
+        },
+        "accuracy": 0.9490861618798956,
+        "macro avg": {
+          "precision": 0.9497425914163683,
+          "recall": 0.9488637818876109,
+          "f1-score": 0.9490828623567092,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.9499179530342705,
+          "recall": 0.9490861618798956,
+          "f1-score": 0.9492838174758311,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          120,
+          0,
+          0,
+          4,
+          3,
+          0
+        ],
+        [
+          2,
+          124,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          128,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          1,
+          0,
+          120,
+          3,
+          0
+        ],
+        [
+          5,
+          3,
+          0,
+          1,
+          117,
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          2,
+          2,
+          118
+        ]
+      ]
+    },
+    "Ridge Classifier": {
+      "accuracy": 0.933420365535248,
+      "macro_precision": 0.9335836617086617,
+      "macro_recall": 0.9330856099937624,
+      "macro_f1": 0.9331936848562767,
+      "rmse": 0.24196055242354977,
+      "train_time_s": 0.11109614372253418,
+      "val_pred_time_s": 0.005982398986816406,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.8968253968253969,
+          "recall": 0.889763779527559,
+          "f1-score": 0.8932806324110671,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9461538461538461,
+          "recall": 0.9534883720930233,
+          "f1-score": 0.9498069498069498,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9772727272727273,
+          "recall": 0.9847328244274809,
+          "f1-score": 0.9809885931558935,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.90625,
+          "recall": 0.9133858267716536,
+          "f1-score": 0.9098039215686274,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.9,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9140625,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.975,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.9512195121951219,
+          "support": 126.0
+        },
+        "accuracy": 0.933420365535248,
+        "macro avg": {
+          "precision": 0.9335836617086617,
+          "recall": 0.9330856099937624,
+          "f1-score": 0.9331936848562767,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.9338343979417739,
+          "recall": 0.933420365535248,
+          "f1-score": 0.9334880863192235,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          113,
+          1,
+          0,
+          7,
+          5,
+          1
+        ],
+        [
+          1,
+          123,
+          1,
+          1,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          129,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          0,
+          116,
+          4,
+          1
+        ],
+        [
+          2,
+          2,
+          1,
+          3,
+          117,
+          1
+        ],
+        [
+          4,
+          2,
+          1,
+          1,
+          1,
+          117
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9386422976501305,
+      "macro_precision": 0.9383448939111618,
+      "macro_recall": 0.9383146075318609,
+      "macro_f1": 0.9383058028226233,
+      "rmse": 0.12532230123582447,
+      "train_time_s": 2.374556064605713,
+      "val_pred_time_s": 0.00420832633972168,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.9133858267716536,
+          "recall": 0.9133858267716536,
+          "f1-score": 0.9133858267716536,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9465648854961832,
+          "recall": 0.9612403100775194,
+          "f1-score": 0.9538461538461539,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9847328244274809,
+          "recall": 0.9847328244274809,
+          "f1-score": 0.9847328244274809,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.928,
+          "recall": 0.9133858267716536,
+          "f1-score": 0.9206349206349206,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.9133858267716536,
+          "recall": 0.9206349206349206,
+          "f1-score": 0.9169960474308301,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.944,
+          "recall": 0.9365079365079365,
+          "f1-score": 0.9402390438247012,
+          "support": 126.0
+        },
+        "accuracy": 0.9386422976501305,
+        "macro avg": {
+          "precision": 0.9383448939111618,
+          "recall": 0.9383146075318609,
+          "f1-score": 0.9383058028226233,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.9386337916478276,
+          "recall": 0.9386422976501305,
+          "f1-score": 0.9386141126174748,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          116,
+          0,
+          0,
+          6,
+          3,
+          2
+        ],
+        [
+          1,
+          124,
+          1,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          1,
+          129,
+          0,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          0,
+          116,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          0,
+          2,
+          116,
+          1
+        ],
+        [
+          4,
+          0,
+          1,
+          1,
+          2,
+          118
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.9386422976501305,
+      "macro_precision": 0.9393690620111815,
+      "macro_recall": 0.9384359272091994,
+      "macro_f1": 0.9386713206431057,
+      "rmse": 0.16495403795850636,
+      "train_time_s": 10.304839611053467,
+      "val_pred_time_s": 0.1352536678314209,
+      "classification_report": {
+        "Bacterial_Leaf_Blight": {
+          "precision": 0.9,
+          "recall": 0.9212598425196851,
+          "f1-score": 0.9105058365758755,
+          "support": 127.0
+        },
+        "Brown_Spot": {
+          "precision": 0.9389312977099237,
+          "recall": 0.9534883720930233,
+          "f1-score": 0.9461538461538461,
+          "support": 129.0
+        },
+        "Healthy": {
+          "precision": 0.9769230769230769,
+          "recall": 0.9694656488549618,
+          "f1-score": 0.9731800766283525,
+          "support": 131.0
+        },
+        "Leaf_Blast": {
+          "precision": 0.928,
+          "recall": 0.9133858267716536,
+          "f1-score": 0.9206349206349206,
+          "support": 127.0
+        },
+        "Leaf_Scald": {
+          "precision": 0.9007633587786259,
+          "recall": 0.9365079365079365,
+          "f1-score": 0.9182879377431906,
+          "support": 126.0
+        },
+        "Sheath_Blight": {
+          "precision": 0.9915966386554622,
+          "recall": 0.9365079365079365,
+          "f1-score": 0.963265306122449,
+          "support": 126.0
+        },
+        "accuracy": 0.9386422976501305,
+        "macro avg": {
+          "precision": 0.9393690620111815,
+          "recall": 0.9384359272091994,
+          "f1-score": 0.9386713206431057,
+          "support": 766.0
+        },
+        "weighted avg": {
+          "precision": 0.9395462404154025,
+          "recall": 0.9386422976501305,
+          "f1-score": 0.938865562774154,
+          "support": 766.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          117,
+          0,
+          0,
+          6,
+          3,
+          1
+        ],
+        [
+          2,
+          123,
+          2,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          4,
+          127,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0,
+          116,
+          4,
+          0
+        ],
+        [
+          3,
+          3,
+          0,
+          2,
+          118,
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          4,
+          118
+        ]
+      ]
+    }
+  }
+}

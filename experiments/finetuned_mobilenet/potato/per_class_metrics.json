@@ -1,0 +1,679 @@
+{
+  "metadata": {
+    "crop": "potato",
+    "class_names": [
+      "Early_Blight",
+      "Healthy",
+      "Late_Blight"
+    ],
+    "train_count": 686,
+    "val_count": 172,
+    "ft_train_count": 617,
+    "ft_dev_count": 69,
+    "pair_overlap": 0,
+    "filename_only_collisions": 0,
+    "epochs": 10,
+    "best_epoch": 8,
+    "best_dev_accuracy": 0.8985507246376812,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "finetune_total_time_s": 403.4551320075989,
+    "checkpoint_size_bytes": 6221231,
+    "checkpoint_size_mb": 5.933028221130371
+  },
+  "finetuned_softmax_head": {
+    "accuracy": 0.8837209302325582,
+    "macro_precision": 0.90892094017094,
+    "macro_recall": 0.9066137566137566,
+    "macro_f1": 0.9059353471118178,
+    "rmse": 0.25600569447397087,
+    "train_time_s": 403.4551320075989,
+    "val_pred_time_s": 2.9162211418151855,
+    "classification_report": {
+      "Early_Blight": {
+        "precision": 0.90625,
+        "recall": 0.8055555555555556,
+        "f1-score": 0.8529411764705882,
+        "support": 72.0
+      },
+      "Healthy": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "Late_Blight": {
+        "precision": 0.8205128205128205,
+        "recall": 0.9142857142857143,
+        "f1-score": 0.8648648648648649,
+        "support": 70.0
+      },
+      "accuracy": 0.8837209302325582,
+      "macro avg": {
+        "precision": 0.90892094017094,
+        "recall": 0.9066137566137566,
+        "f1-score": 0.9059353471118178,
+        "support": 172.0
+      },
+      "weighted avg": {
+        "precision": 0.8877087060226595,
+        "recall": 0.8837209302325582,
+        "f1-score": 0.8834436351536215,
+        "support": 172.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        58,
+        0,
+        14
+      ],
+      [
+        0,
+        30,
+        0
+      ],
+      [
+        6,
+        0,
+        64
+      ]
+    ]
+  },
+  "default_frozen_classifiers": {
+    "Jacobi-DMR": {
+      "accuracy": 0.8546511627906976,
+      "macro_precision": 0.8696457779595175,
+      "macro_recall": 0.8824074074074074,
+      "macro_f1": 0.8755464980012936,
+      "rmse": 0.2904700376208958,
+      "train_time_s": 0.23418688774108887,
+      "val_pred_time_s": 0.0009734630584716797,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8356164383561644,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.8413793103448276,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.835820895522388,
+          "recall": 0.8,
+          "f1-score": 0.8175182481751825,
+          "support": 70.0
+        },
+        "accuracy": 0.8546511627906976,
+        "macro avg": {
+          "precision": 0.8696457779595175,
+          "recall": 0.8824074074074074,
+          "f1-score": 0.8755464980012936,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.8534700363268081,
+          "recall": 0.8546511627906976,
+          "f1-score": 0.8537084057070145,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          61,
+          0,
+          11
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          12,
+          2,
+          56
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.9011627906976745,
+      "macro_precision": 0.9136604573678632,
+      "macro_recall": 0.9202380952380952,
+      "macro_f1": 0.9167877083841653,
+      "rmse": 0.2686750304496295,
+      "train_time_s": 0.1201319694519043,
+      "val_pred_time_s": 0.060864925384521484,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.9,
+          "recall": 0.875,
+          "f1-score": 0.8873239436619719,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1-score": 0.9836065573770492,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8732394366197183,
+          "recall": 0.8857142857142857,
+          "f1-score": 0.8794326241134752,
+          "support": 70.0
+        },
+        "accuracy": 0.9011627906976745,
+        "macro avg": {
+          "precision": 0.9136604573678632,
+          "recall": 0.9202380952380952,
+          "f1-score": 0.9167877083841653,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.9009245269063744,
+          "recall": 0.9011627906976745,
+          "f1-score": 0.9009058392611436,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          63,
+          0,
+          9
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          7,
+          1,
+          62
+        ]
+      ]
+    },
+    "Ridge Classifier": {
+      "accuracy": 0.8488372093023255,
+      "macro_precision": 0.8650525525525525,
+      "macro_recall": 0.8776455026455027,
+      "macro_f1": 0.8707273010839334,
+      "rmse": 0.31315022282626925,
+      "train_time_s": 0.024448871612548828,
+      "val_pred_time_s": 0.0013549327850341797,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8243243243243243,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.8356164383561644,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1-score": 0.967741935483871,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8333333333333334,
+          "recall": 0.7857142857142857,
+          "f1-score": 0.8088235294117647,
+          "support": 70.0
+        },
+        "accuracy": 0.8488372093023255,
+        "macro avg": {
+          "precision": 0.8650525525525525,
+          "recall": 0.8776455026455027,
+          "f1-score": 0.8707273010839334,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.8477307249109576,
+          "recall": 0.8488372093023255,
+          "f1-score": 0.8477574923545552,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          61,
+          0,
+          11
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          13,
+          2,
+          55
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9011627906976745,
+      "macro_precision": 0.9135629317957509,
+      "macro_recall": 0.9201058201058201,
+      "macro_f1": 0.9167310959975189,
+      "rmse": 0.23908989868630115,
+      "train_time_s": 0.40862178802490234,
+      "val_pred_time_s": 0.0025970935821533203,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8888888888888888,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1-score": 0.9836065573770492,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8840579710144928,
+          "recall": 0.8714285714285714,
+          "f1-score": 0.8776978417266187,
+          "support": 70.0
+        },
+        "accuracy": 0.9011627906976745,
+        "macro avg": {
+          "precision": 0.9135629317957509,
+          "recall": 0.9201058201058201,
+          "f1-score": 0.9167310959975189,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.9006762560205269,
+          "recall": 0.9011627906976745,
+          "f1-score": 0.900854916524272,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          64,
+          0,
+          8
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          8,
+          1,
+          61
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.8837209302325582,
+      "macro_precision": 0.9005211093446387,
+      "macro_recall": 0.8998677248677248,
+      "macro_f1": 0.8997354497354498,
+      "rmse": 0.27450801657290574,
+      "train_time_s": 1.0515763759613037,
+      "val_pred_time_s": 0.019277572631835938,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8970588235294118,
+          "recall": 0.8472222222222222,
+          "f1-score": 0.8714285714285714,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.9666666666666667,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9666666666666667,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8378378378378378,
+          "recall": 0.8857142857142857,
+          "f1-score": 0.8611111111111112,
+          "support": 70.0
+        },
+        "accuracy": 0.8837209302325582,
+        "macro avg": {
+          "precision": 0.9005211093446387,
+          "recall": 0.8998677248677248,
+          "f1-score": 0.8997354497354498,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.8850981624579436,
+          "recall": 0.8837209302325582,
+          "f1-score": 0.8838409007013659,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          61,
+          0,
+          11
+        ],
+        [
+          0,
+          29,
+          1
+        ],
+        [
+          7,
+          1,
+          62
+        ]
+      ]
+    }
+  },
+  "finetuned_classifiers": {
+    "Jacobi-DMR": {
+      "accuracy": 0.8604651162790697,
+      "macro_precision": 0.880461262196837,
+      "macro_recall": 0.8873015873015874,
+      "macro_f1": 0.8837796083697723,
+      "rmse": 0.27921713261384246,
+      "train_time_s": 0.2126598358154297,
+      "val_pred_time_s": 0.0006759166717529297,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8450704225352113,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8391608391608392,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1-score": 0.9836065573770492,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8285714285714286,
+          "recall": 0.8285714285714286,
+          "f1-score": 0.8285714285714286,
+          "support": 70.0
+        },
+        "accuracy": 0.8604651162790697,
+        "macro avg": {
+          "precision": 0.880461262196837,
+          "recall": 0.8873015873015874,
+          "f1-score": 0.8837796083697723,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.859751909808438,
+          "recall": 0.8604651162790697,
+          "f1-score": 0.8600452159354179,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          12
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          11,
+          1,
+          58
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.877906976744186,
+      "macro_precision": 0.9024212271973466,
+      "macro_recall": 0.9017195767195766,
+      "macro_f1": 0.9013644257008187,
+      "rmse": 0.2774662887532414,
+      "train_time_s": 0.06988096237182617,
+      "val_pred_time_s": 0.02823185920715332,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8805970149253731,
+          "recall": 0.8194444444444444,
+          "f1-score": 0.8489208633093526,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8266666666666667,
+          "recall": 0.8857142857142857,
+          "f1-score": 0.8551724137931035,
+          "support": 70.0
+        },
+        "accuracy": 0.877906976744186,
+        "macro avg": {
+          "precision": 0.9024212271973466,
+          "recall": 0.9017195767195766,
+          "f1-score": 0.9013644257008187,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.8794747194261252,
+          "recall": 0.877906976744186,
+          "f1-score": 0.8778161111848292,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          59,
+          0,
+          13
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          8,
+          0,
+          62
+        ]
+      ]
+    },
+    "Ridge Classifier": {
+      "accuracy": 0.8604651162790697,
+      "macro_precision": 0.880461262196837,
+      "macro_recall": 0.8873015873015874,
+      "macro_f1": 0.8837796083697723,
+      "rmse": 0.2876223988819288,
+      "train_time_s": 0.025710105895996094,
+      "val_pred_time_s": 0.0013914108276367188,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8450704225352113,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.8391608391608392,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 0.967741935483871,
+          "recall": 1.0,
+          "f1-score": 0.9836065573770492,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8285714285714286,
+          "recall": 0.8285714285714286,
+          "f1-score": 0.8285714285714286,
+          "support": 70.0
+        },
+        "accuracy": 0.8604651162790697,
+        "macro avg": {
+          "precision": 0.880461262196837,
+          "recall": 0.8873015873015874,
+          "f1-score": 0.8837796083697723,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.859751909808438,
+          "recall": 0.8604651162790697,
+          "f1-score": 0.8600452159354179,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          60,
+          0,
+          12
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          11,
+          1,
+          58
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8895348837209303,
+      "macro_precision": 0.9107981220657276,
+      "macro_recall": 0.9108465608465609,
+      "macro_f1": 0.9107936980277406,
+      "rmse": 0.2586502863913976,
+      "train_time_s": 0.14478015899658203,
+      "val_pred_time_s": 0.0008835792541503906,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8732394366197183,
+          "recall": 0.8611111111111112,
+          "f1-score": 0.8671328671328671,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8591549295774648,
+          "recall": 0.8714285714285714,
+          "f1-score": 0.8652482269503546,
+          "support": 70.0
+        },
+        "accuracy": 0.8895348837209303,
+        "macro avg": {
+          "precision": 0.9107981220657276,
+          "recall": 0.9108465608465609,
+          "f1-score": 0.9107936980277406,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.8896167703897805,
+          "recall": 0.8895348837209303,
+          "f1-score": 0.8895403623261119,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          62,
+          0,
+          10
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          9,
+          0,
+          61
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.8604651162790697,
+      "macro_precision": 0.8887559808612441,
+      "macro_recall": 0.8876984126984127,
+      "macro_f1": 0.8872344649593012,
+      "rmse": 0.22901118756734953,
+      "train_time_s": 0.8846774101257324,
+      "val_pred_time_s": 0.02138805389404297,
+      "classification_report": {
+        "Early_Blight": {
+          "precision": 0.8636363636363636,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.8260869565217391,
+          "support": 72.0
+        },
+        "Healthy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 30.0
+        },
+        "Late_Blight": {
+          "precision": 0.8026315789473685,
+          "recall": 0.8714285714285714,
+          "f1-score": 0.8356164383561644,
+          "support": 70.0
+        },
+        "accuracy": 0.8604651162790697,
+        "macro avg": {
+          "precision": 0.8887559808612441,
+          "recall": 0.8876984126984127,
+          "f1-score": 0.8872344649593012,
+          "support": 172.0
+        },
+        "weighted avg": {
+          "precision": 0.8625931901635696,
+          "recall": 0.8604651162790697,
+          "f1-score": 0.8602989043866089,
+          "support": 172.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          57,
+          0,
+          15
+        ],
+        [
+          0,
+          30,
+          0
+        ],
+        [
+          9,
+          0,
+          61
+        ]
+      ]
+    }
+  }
+}

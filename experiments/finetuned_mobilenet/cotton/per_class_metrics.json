@@ -1,0 +1,1475 @@
+{
+  "metadata": {
+    "crop": "cotton",
+    "class_names": [
+      "Bacterial_Blight",
+      "Curl_Virus",
+      "Fussarium_Wilt",
+      "Healthy",
+      "Leaf_Hopper_Jassids",
+      "Leaf_Redding",
+      "Leaf_Variegation"
+    ],
+    "train_count": 2852,
+    "val_count": 714,
+    "ft_train_count": 2566,
+    "ft_dev_count": 286,
+    "pair_overlap": 0,
+    "filename_only_collisions": 0,
+    "epochs": 5,
+    "best_epoch": 4,
+    "best_dev_accuracy": 0.965034965034965,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "device": "cpu",
+    "finetune_total_time_s": 667.3785026073456,
+    "checkpoint_size_bytes": 6237615,
+    "checkpoint_size_mb": 5.948653221130371
+  },
+  "finetuned_softmax_head": {
+    "accuracy": 0.9635854341736695,
+    "macro_precision": 0.9673218470435236,
+    "macro_recall": 0.9497572992215378,
+    "macro_f1": 0.9575987029670082,
+    "rmse": 0.09126900009964425,
+    "train_time_s": 667.3785026073456,
+    "val_pred_time_s": 11.959005117416382,
+    "classification_report": {
+      "Bacterial_Blight": {
+        "precision": 0.9448275862068966,
+        "recall": 0.9785714285714285,
+        "f1-score": 0.9614035087719298,
+        "support": 140.0
+      },
+      "Curl_Virus": {
+        "precision": 0.9939759036144579,
+        "recall": 0.9705882352941176,
+        "f1-score": 0.9821428571428571,
+        "support": 170.0
+      },
+      "Fussarium_Wilt": {
+        "precision": 0.9880952380952381,
+        "recall": 0.9880952380952381,
+        "f1-score": 0.9880952380952381,
+        "support": 84.0
+      },
+      "Healthy": {
+        "precision": 0.9310344827586207,
+        "recall": 0.9926470588235294,
+        "f1-score": 0.9608540925266904,
+        "support": 136.0
+      },
+      "Leaf_Hopper_Jassids": {
+        "precision": 0.9487179487179487,
+        "recall": 0.8222222222222222,
+        "f1-score": 0.8809523809523809,
+        "support": 45.0
+      },
+      "Leaf_Redding": {
+        "precision": 0.9646017699115044,
+        "recall": 0.9396551724137931,
+        "f1-score": 0.9519650655021834,
+        "support": 116.0
+      },
+      "Leaf_Variegation": {
+        "precision": 1.0,
+        "recall": 0.9565217391304348,
+        "f1-score": 0.9777777777777777,
+        "support": 23.0
+      },
+      "accuracy": 0.9635854341736695,
+      "macro avg": {
+        "precision": 0.9673218470435236,
+        "recall": 0.9497572992215378,
+        "f1-score": 0.9575987029670082,
+        "support": 714.0
+      },
+      "weighted avg": {
+        "precision": 0.964227686751594,
+        "recall": 0.9635854341736695,
+        "f1-score": 0.9633005982576821,
+        "support": 714.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        137,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        165,
+        0,
+        2,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        83,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        135,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        4,
+        37,
+        2,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        2,
+        109,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        22
+      ]
+    ]
+  },
+  "default_frozen_classifiers": {
+    "Jacobi-DMR": {
+      "accuracy": 0.9481792717086834,
+      "macro_precision": 0.9544431618320747,
+      "macro_recall": 0.9341633604966225,
+      "macro_f1": 0.943041240586368,
+      "rmse": 0.10925921299627459,
+      "train_time_s": 2.2524430751800537,
+      "val_pred_time_s": 0.0023925304412841797,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9492753623188406,
+          "recall": 0.9357142857142857,
+          "f1-score": 0.9424460431654677,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9590643274853801,
+          "recall": 0.9647058823529412,
+          "f1-score": 0.9618768328445748,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9880952380952381,
+          "recall": 0.9880952380952381,
+          "f1-score": 0.9880952380952381,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.8993288590604027,
+          "recall": 0.9852941176470589,
+          "f1-score": 0.9403508771929825,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.9210526315789473,
+          "recall": 0.7777777777777778,
+          "f1-score": 0.8433734939759037,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9310344827586207,
+          "f1-score": 0.9473684210526315,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9481792717086834,
+        "macro avg": {
+          "precision": 0.9544431618320747,
+          "recall": 0.9341633604966225,
+          "f1-score": 0.943041240586368,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9489533928677348,
+          "recall": 0.9481792717086834,
+          "f1-score": 0.9477376188864127,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          131,
+          1,
+          1,
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          164,
+          0,
+          4,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          83,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          134,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          5,
+          35,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          0,
+          0,
+          2,
+          108,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          22
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.9537815126050421,
+      "macro_precision": 0.9545683631597675,
+      "macro_recall": 0.9452077782637293,
+      "macro_f1": 0.9494329058000439,
+      "rmse": 0.17236365711147814,
+      "train_time_s": 2.5570340156555176,
+      "val_pred_time_s": 2.414027690887451,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.935251798561151,
+          "recall": 0.9285714285714286,
+          "f1-score": 0.931899641577061,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9880239520958084,
+          "recall": 0.9705882352941176,
+          "f1-score": 0.9792284866468842,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9655172413793104,
+          "recall": 1.0,
+          "f1-score": 0.9824561403508771,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9241379310344827,
+          "recall": 0.9852941176470589,
+          "f1-score": 0.9537366548042705,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.9047619047619048,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.8735632183908046,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9310344827586207,
+          "f1-score": 0.9473684210526315,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9537815126050421,
+        "macro avg": {
+          "precision": 0.9545683631597675,
+          "recall": 0.9452077782637293,
+          "f1-score": 0.9494329058000439,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9541413993316932,
+          "recall": 0.9537815126050421,
+          "f1-score": 0.9535900055352854,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          130,
+          1,
+          2,
+          5,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          165,
+          0,
+          3,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          134,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          3,
+          38,
+          2,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          1,
+          108,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          22
+        ]
+      ]
+    },
+    "Ridge Classifier": {
+      "accuracy": 0.9467787114845938,
+      "macro_precision": 0.9533417806817341,
+      "macro_recall": 0.9309887573220194,
+      "macro_f1": 0.9406244253503436,
+      "rmse": 0.2332082046062095,
+      "train_time_s": 0.09879851341247559,
+      "val_pred_time_s": 0.005866050720214844,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9492753623188406,
+          "recall": 0.9357142857142857,
+          "f1-score": 0.9424460431654677,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9534883720930233,
+          "recall": 0.9647058823529412,
+          "f1-score": 0.9590643274853801,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9880952380952381,
+          "recall": 0.9880952380952381,
+          "f1-score": 0.9880952380952381,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.8993288590604027,
+          "recall": 0.9852941176470589,
+          "f1-score": 0.9403508771929825,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.918918918918919,
+          "recall": 0.7555555555555555,
+          "f1-score": 0.8292682926829268,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9310344827586207,
+          "f1-score": 0.9473684210526315,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9467787114845938,
+        "macro avg": {
+          "precision": 0.9533417806817341,
+          "recall": 0.9309887573220194,
+          "f1-score": 0.9406244253503436,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.947491306752326,
+          "recall": 0.9467787114845938,
+          "f1-score": 0.9461789914785035,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          131,
+          1,
+          1,
+          5,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          164,
+          0,
+          4,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          83,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          134,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          3,
+          0,
+          5,
+          34,
+          2,
+          0
+        ],
+        [
+          5,
+          1,
+          0,
+          0,
+          2,
+          108,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          22
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9509803921568627,
+      "macro_precision": 0.9496660252329537,
+      "macro_recall": 0.9373557118999524,
+      "macro_f1": 0.942815180623065,
+      "rmse": 0.09817047000004485,
+      "train_time_s": 6.471630811691284,
+      "val_pred_time_s": 0.004869699478149414,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9361702127659575,
+          "recall": 0.9428571428571428,
+          "f1-score": 0.9395017793594306,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9937888198757764,
+          "recall": 0.9411764705882353,
+          "f1-score": 0.9667673716012085,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9655172413793104,
+          "recall": 1.0,
+          "f1-score": 0.9824561403508771,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9305555555555556,
+          "recall": 0.9852941176470589,
+          "f1-score": 0.9571428571428572,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.8809523809523809,
+          "recall": 0.8222222222222222,
+          "f1-score": 0.8505747126436781,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.940677966101695,
+          "recall": 0.9568965517241379,
+          "f1-score": 0.9487179487179487,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9130434782608695,
+          "f1-score": 0.9545454545454546,
+          "support": 23.0
+        },
+        "accuracy": 0.9509803921568627,
+        "macro avg": {
+          "precision": 0.9496660252329537,
+          "recall": 0.9373557118999524,
+          "f1-score": 0.942815180623065,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9515804400674893,
+          "recall": 0.9509803921568627,
+          "f1-score": 0.9507845045073123,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          132,
+          0,
+          2,
+          2,
+          1,
+          3,
+          0
+        ],
+        [
+          3,
+          160,
+          0,
+          3,
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          134,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          37,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          1,
+          111,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          21
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.9187675070028011,
+      "macro_precision": 0.9314753761681428,
+      "macro_recall": 0.8614223600484673,
+      "macro_f1": 0.8877003211199842,
+      "rmse": 0.1857904925239431,
+      "train_time_s": 10.366825819015503,
+      "val_pred_time_s": 0.11191940307617188,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9014084507042254,
+          "recall": 0.9142857142857143,
+          "f1-score": 0.9078014184397163,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9171270718232044,
+          "recall": 0.9764705882352941,
+          "f1-score": 0.9458689458689459,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9642857142857143,
+          "f1-score": 0.9642857142857143,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.8843537414965986,
+          "recall": 0.9558823529411765,
+          "f1-score": 0.9187279151943463,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.90625,
+          "recall": 0.6444444444444445,
+          "f1-score": 0.7532467532467533,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9469026548672567,
+          "recall": 0.9224137931034483,
+          "f1-score": 0.9344978165938864,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.6521739130434783,
+          "f1-score": 0.7894736842105263,
+          "support": 23.0
+        },
+        "accuracy": 0.9187675070028011,
+        "macro avg": {
+          "precision": 0.9314753761681428,
+          "recall": 0.8614223600484673,
+          "f1-score": 0.8877003211199842,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.920172061788061,
+          "recall": 0.9187675070028011,
+          "f1-score": 0.9163762761954467,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          128,
+          3,
+          1,
+          7,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          166,
+          1,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          81,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          130,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          0,
+          5,
+          29,
+          5,
+          0
+        ],
+        [
+          8,
+          0,
+          0,
+          0,
+          1,
+          107,
+          0
+        ],
+        [
+          3,
+          2,
+          0,
+          1,
+          2,
+          0,
+          15
+        ]
+      ]
+    }
+  },
+  "finetuned_classifiers": {
+    "Jacobi-DMR": {
+      "accuracy": 0.9747899159663865,
+      "macro_precision": 0.9757603848248529,
+      "macro_recall": 0.9633935583228794,
+      "macro_f1": 0.9691883783932137,
+      "rmse": 0.0795579585997811,
+      "train_time_s": 1.9375946521759033,
+      "val_pred_time_s": 0.001430511474609375,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9784172661870504,
+          "recall": 0.9714285714285714,
+          "f1-score": 0.974910394265233,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9823529411764705,
+          "recall": 0.9823529411764705,
+          "f1-score": 0.9823529411764705,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9882352941176471,
+          "recall": 1.0,
+          "f1-score": 0.9940828402366864,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.9782608695652174,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.9512195121951219,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9069767441860465,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9658119658119658,
+          "recall": 0.9741379310344828,
+          "f1-score": 0.9699570815450643,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9747899159663865,
+        "macro avg": {
+          "precision": 0.9757603848248529,
+          "recall": 0.9633935583228794,
+          "f1-score": 0.9691883783932137,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9747508476160994,
+          "recall": 0.9747899159663865,
+          "f1-score": 0.9745822911405775,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          136,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          167,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          135,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          39,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          113,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          22
+        ]
+      ]
+    },
+    "Support Vector Machine": {
+      "accuracy": 0.9775910364145658,
+      "macro_precision": 0.978181434701556,
+      "macro_recall": 0.9689293358522819,
+      "macro_f1": 0.9733239157493341,
+      "rmse": 0.15650159418215956,
+      "train_time_s": 0.6819603443145752,
+      "val_pred_time_s": 0.7525880336761475,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.965034965034965,
+          "recall": 0.9857142857142858,
+          "f1-score": 0.9752650176678446,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9940828402366864,
+          "recall": 0.9882352941176471,
+          "f1-score": 0.9911504424778761,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9882352941176471,
+          "recall": 1.0,
+          "f1-score": 0.9940828402366864,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.9782608695652174,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.9534883720930233,
+          "recall": 0.9111111111111111,
+          "f1-score": 0.9318181818181818,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9821428571428571,
+          "recall": 0.9482758620689655,
+          "f1-score": 0.9649122807017544,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9775910364145658,
+        "macro avg": {
+          "precision": 0.978181434701556,
+          "recall": 0.9689293358522819,
+          "f1-score": 0.9733239157493341,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9777158935106844,
+          "recall": 0.9775910364145658,
+          "f1-score": 0.9774925016352926,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          138,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          168,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          135,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          41,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          2,
+          110,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          22
+        ]
+      ]
+    },
+    "Ridge Classifier": {
+      "accuracy": 0.9747899159663865,
+      "macro_precision": 0.9757603848248529,
+      "macro_recall": 0.9633935583228794,
+      "macro_f1": 0.9691883783932137,
+      "rmse": 0.21391149169085774,
+      "train_time_s": 0.10228872299194336,
+      "val_pred_time_s": 0.006836891174316406,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9784172661870504,
+          "recall": 0.9714285714285714,
+          "f1-score": 0.974910394265233,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9823529411764705,
+          "recall": 0.9823529411764705,
+          "f1-score": 0.9823529411764705,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9882352941176471,
+          "recall": 1.0,
+          "f1-score": 0.9940828402366864,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9642857142857143,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.9782608695652174,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.9512195121951219,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9069767441860465,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9658119658119658,
+          "recall": 0.9741379310344828,
+          "f1-score": 0.9699570815450643,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9747899159663865,
+        "macro avg": {
+          "precision": 0.9757603848248529,
+          "recall": 0.9633935583228794,
+          "f1-score": 0.9691883783932137,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9747508476160994,
+          "recall": 0.9747899159663865,
+          "f1-score": 0.9745822911405775,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          136,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          167,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          135,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          39,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          113,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          22
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9747899159663865,
+      "macro_precision": 0.9780374568322223,
+      "macro_recall": 0.9610282443812108,
+      "macro_f1": 0.9687447163006286,
+      "rmse": 0.08014427325753928,
+      "train_time_s": 2.316922187805176,
+      "val_pred_time_s": 0.004584550857543945,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9517241379310345,
+          "recall": 0.9857142857142858,
+          "f1-score": 0.968421052631579,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9881656804733728,
+          "recall": 0.9823529411764705,
+          "f1-score": 0.9852507374631269,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9882352941176471,
+          "recall": 1.0,
+          "f1-score": 0.9940828402366864,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9782608695652174,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.9854014598540146,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.9743589743589743,
+          "recall": 0.8444444444444444,
+          "f1-score": 0.9047619047619048,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9655172413793104,
+          "recall": 0.9655172413793104,
+          "f1-score": 0.9655172413793104,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.9747899159663865,
+        "macro avg": {
+          "precision": 0.9780374568322223,
+          "recall": 0.9610282443812108,
+          "f1-score": 0.9687447163006286,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9749733078483529,
+          "recall": 0.9747899159663865,
+          "f1-score": 0.9744990258548386,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          138,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          167,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          135,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          1,
+          38,
+          2,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          0,
+          112,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          22
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.969187675070028,
+      "macro_precision": 0.9742757899204387,
+      "macro_recall": 0.9588586409076374,
+      "macro_f1": 0.9659177697086225,
+      "rmse": 0.10940363872834372,
+      "train_time_s": 9.35767936706543,
+      "val_pred_time_s": 0.09813499450683594,
+      "classification_report": {
+        "Bacterial_Blight": {
+          "precision": 0.9444444444444444,
+          "recall": 0.9714285714285714,
+          "f1-score": 0.9577464788732394,
+          "support": 140.0
+        },
+        "Curl_Virus": {
+          "precision": 0.9880952380952381,
+          "recall": 0.9764705882352941,
+          "f1-score": 0.9822485207100592,
+          "support": 170.0
+        },
+        "Fussarium_Wilt": {
+          "precision": 0.9882352941176471,
+          "recall": 1.0,
+          "f1-score": 0.9940828402366864,
+          "support": 84.0
+        },
+        "Healthy": {
+          "precision": 0.9507042253521126,
+          "recall": 0.9926470588235294,
+          "f1-score": 0.9712230215827338,
+          "support": 136.0
+        },
+        "Leaf_Hopper_Jassids": {
+          "precision": 0.975,
+          "recall": 0.8666666666666667,
+          "f1-score": 0.9176470588235294,
+          "support": 45.0
+        },
+        "Leaf_Redding": {
+          "precision": 0.9734513274336283,
+          "recall": 0.9482758620689655,
+          "f1-score": 0.9606986899563319,
+          "support": 116.0
+        },
+        "Leaf_Variegation": {
+          "precision": 1.0,
+          "recall": 0.9565217391304348,
+          "f1-score": 0.9777777777777777,
+          "support": 23.0
+        },
+        "accuracy": 0.969187675070028,
+        "macro avg": {
+          "precision": 0.9742757899204387,
+          "recall": 0.9588586409076374,
+          "f1-score": 0.9659177697086225,
+          "support": 714.0
+        },
+        "weighted avg": {
+          "precision": 0.9696096723172034,
+          "recall": 0.969187675070028,
+          "f1-score": 0.9690197474075339,
+          "support": 714.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          136,
+          1,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          2,
+          166,
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          84,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          135,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          2,
+          39,
+          2,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          0,
+          1,
+          110,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          22
+        ]
+      ]
+    }
+  }
+}
