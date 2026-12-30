@@ -1,0 +1,14 @@
+Benchmark,Preprocessing Included,Timed Calls,Mean (ms/img),Median (ms/img),Std (ms),P95 (ms/img)
+Image Preprocessing (decode + 224x224 bilinear + norm),Only preproc,200,32.3642,9.1754,56.3049,185.9207
+HEAD-ONLY: Jacobi-DMR Crop Identifier (NumPy),No,10000,0.0086,0.0085,0.0021,0.0093
+HEAD-ONLY: Built-in Crop Head (ONNX Runtime),No,10000,0.1358,0.0857,1.0978,0.1962
+"HEAD-ONLY: Jacobi-DMR Disease Head (avg, 5 crops)",No,10000,0.0237,0.0157,0.6242,0.0222
+"Backbone ONLY (MobileNetV3-Small ONNX, 576-dim)",No,600,4.8968,4.3593,2.05,7.921
+E2E Crop-ID: Backbone + Jacobi-DMR,No,600,4.968,3.7759,5.9009,6.3811
+E2E Crop-ID: Backbone + Built-in Crop Head,No,600,4.2969,4.0863,0.81,5.8738
+E2E Crop-ID: Backbone + Jacobi-DMR,Yes (+mean preproc),600,37.3322,12.9513,5.9009,192.3018
+E2E Crop-ID: Backbone + Built-in Crop Head,Yes (+mean preproc),600,36.6611,13.2617,0.81,191.7945
+FULL Pipeline A: Backbone + Jacobi Crop-ID + Jacobi Disease,No,600,3.9116,3.8443,0.63,5.0211
+FULL Pipeline B: Dual ONNX (Crop Head) + Jacobi Disease,No,600,4.7305,3.8122,4.5348,7.0724
+FULL Pipeline A: Backbone + Jacobi Crop-ID + Jacobi Disease,Yes (+mean preproc),600,36.2758,13.0197,0.63,190.9418
+FULL Pipeline B: Dual ONNX (Crop Head) + Jacobi Disease,Yes (+mean preproc),600,37.0947,12.9876,4.5348,192.9931

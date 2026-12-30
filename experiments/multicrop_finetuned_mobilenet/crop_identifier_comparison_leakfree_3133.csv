@@ -1,0 +1,4 @@
+Model,Train Images,"Clean Val Acc (3,133)",Macro F1,RMSE,Correct
+Default MobileNet + Jacobi-DMR (lambda=5),800,82.6,72.86,0.232,2588/3133
+Shared Fine-Tuned + Jacobi-DMR (lambda=5),800,91.89,87.08,0.157,2879/3133
+Shared Fine-Tuned + Built-in Crop Head,11676,98.34,96.73,0.0729,3081/3133

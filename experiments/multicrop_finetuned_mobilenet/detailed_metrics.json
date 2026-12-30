@@ -1,0 +1,533 @@
+{
+  "metadata": {
+    "crops": [
+      "cocoa",
+      "cotton",
+      "potato",
+      "rice",
+      "tomato"
+    ],
+    "total_classes": 27,
+    "clean_pool_size": 12974,
+    "excluded_ci_val_overlaps": 174,
+    "ft_train_size": 11676,
+    "ft_dev_size": 1298,
+    "samples_per_crop_per_epoch": 1200,
+    "epochs": 6,
+    "best_epoch": 6,
+    "best_dev_macro_crop_disease_acc": 0.8593108925129442,
+    "learning_rate": 0.0002,
+    "crop_loss_weight": 0.5,
+    "total_finetune_time_s": 2280.2227902412415,
+    "full_checkpoint_mb": 6.048911094665527,
+    "backbone_checkpoint_mb": 3.6578855514526367
+  },
+  "crop_id_reports_200": {
+    "default_frozen": {
+      "classification_report": {
+        "Cocoa": {
+          "precision": 0.975609756097561,
+          "recall": 1.0,
+          "f1-score": 0.9876543209876543,
+          "support": 40.0
+        },
+        "Cotton": {
+          "precision": 0.8297872340425532,
+          "recall": 0.975,
+          "f1-score": 0.896551724137931,
+          "support": 40.0
+        },
+        "Potato": {
+          "precision": 0.8157894736842105,
+          "recall": 0.775,
+          "f1-score": 0.7948717948717948,
+          "support": 40.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "Tomato": {
+          "precision": 0.7941176470588235,
+          "recall": 0.675,
+          "f1-score": 0.7297297297297297,
+          "support": 40.0
+        },
+        "accuracy": 0.885,
+        "macro avg": {
+          "precision": 0.8830608221766296,
+          "recall": 0.885,
+          "f1-score": 0.8817615139454219,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8830608221766295,
+          "recall": 0.885,
+          "f1-score": 0.881761513945422,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          39,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          31,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          1,
+          6,
+          6,
+          0,
+          27
+        ]
+      ]
+    },
+    "shared_mc_ft_jacobi": {
+      "classification_report": {
+        "Cocoa": {
+          "precision": 0.9743589743589743,
+          "recall": 0.95,
+          "f1-score": 0.9620253164556962,
+          "support": 40.0
+        },
+        "Cotton": {
+          "precision": 0.8863636363636364,
+          "recall": 0.975,
+          "f1-score": 0.9285714285714286,
+          "support": 40.0
+        },
+        "Potato": {
+          "precision": 0.8529411764705882,
+          "recall": 0.725,
+          "f1-score": 0.7837837837837838,
+          "support": 40.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "Tomato": {
+          "precision": 0.7209302325581395,
+          "recall": 0.775,
+          "f1-score": 0.7469879518072289,
+          "support": 40.0
+        },
+        "accuracy": 0.885,
+        "macro avg": {
+          "precision": 0.8869188039502678,
+          "recall": 0.885,
+          "f1-score": 0.8842736961236275,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.8869188039502677,
+          "recall": 0.885,
+          "f1-score": 0.8842736961236275,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          38,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          39,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          29,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          1,
+          3,
+          5,
+          0,
+          31
+        ]
+      ]
+    },
+    "shared_mc_ft_crop_head": {
+      "classification_report": {
+        "Cocoa": {
+          "precision": 0.975,
+          "recall": 0.975,
+          "f1-score": 0.975,
+          "support": 40.0
+        },
+        "Cotton": {
+          "precision": 0.8695652173913043,
+          "recall": 1.0,
+          "f1-score": 0.9302325581395349,
+          "support": 40.0
+        },
+        "Potato": {
+          "precision": 0.9354838709677419,
+          "recall": 0.725,
+          "f1-score": 0.8169014084507042,
+          "support": 40.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 40.0
+        },
+        "Tomato": {
+          "precision": 0.7441860465116279,
+          "recall": 0.8,
+          "f1-score": 0.7710843373493976,
+          "support": 40.0
+        },
+        "accuracy": 0.9,
+        "macro avg": {
+          "precision": 0.9048470269741348,
+          "recall": 0.9,
+          "f1-score": 0.8986436607879273,
+          "support": 200.0
+        },
+        "weighted avg": {
+          "precision": 0.9048470269741348,
+          "recall": 0.9,
+          "f1-score": 0.8986436607879272,
+          "support": 200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          39,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          40,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          29,
+          0,
+          11
+        ],
+        [
+          0,
+          0,
+          0,
+          40,
+          0
+        ],
+        [
+          1,
+          5,
+          2,
+          0,
+          32
+        ]
+      ]
+    }
+  },
+  "crop_id_reports_3290": {
+    "default_frozen": {
+      "classification_report": {
+        "Cocoa": {
+          "precision": 0.9797608095676172,
+          "recall": 0.9638009049773756,
+          "f1-score": 0.9717153284671532,
+          "support": 1105.0
+        },
+        "Cotton": {
+          "precision": 0.8560606060606061,
+          "recall": 0.7913165266106442,
+          "f1-score": 0.8224163027656477,
+          "support": 714.0
+        },
+        "Potato": {
+          "precision": 0.3145631067961165,
+          "recall": 0.9418604651162791,
+          "f1-score": 0.47161572052401746,
+          "support": 172.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 0.9908616187989556,
+          "f1-score": 0.9954098360655738,
+          "support": 766.0
+        },
+        "Tomato": {
+          "precision": 0.7211895910780669,
+          "recall": 0.36397748592870544,
+          "f1-score": 0.4837905236907731,
+          "support": 533.0
+        },
+        "accuracy": 0.8343465045592705,
+        "macro avg": {
+          "precision": 0.7743148227004812,
+          "recall": 0.810363400286392,
+          "f1-score": 0.748989542302633,
+          "support": 3290.0
+        },
+        "weighted avg": {
+          "precision": 0.8809610558398273,
+          "recall": 0.8343465045592705,
+          "f1-score": 0.8396391688797628,
+          "support": 3290.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1065,
+          18,
+          9,
+          0,
+          13
+        ],
+        [
+          12,
+          565,
+          82,
+          0,
+          55
+        ],
+        [
+          0,
+          6,
+          162,
+          0,
+          4
+        ],
+        [
+          2,
+          1,
+          1,
+          759,
+          3
+        ],
+        [
+          8,
+          70,
+          261,
+          0,
+          194
+        ]
+      ]
+    },
+    "shared_mc_ft_jacobi": {
+      "classification_report": {
+        "Cocoa": {
+          "precision": 0.9953917050691244,
+          "recall": 0.9773755656108597,
+          "f1-score": 0.9863013698630136,
+          "support": 1105.0
+        },
+        "Cotton": {
+          "precision": 0.9598070739549839,
+          "recall": 0.8361344537815126,
+          "f1-score": 0.8937125748502994,
+          "support": 714.0
+        },
+        "Potato": {
+          "precision": 0.6022304832713755,
+          "recall": 0.9418604651162791,
+          "f1-score": 0.7346938775510204,
+          "support": 172.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 0.9986945169712794,
+          "f1-score": 0.999346832135859,
+          "support": 766.0
+        },
+        "Tomato": {
+          "precision": 0.7868852459016393,
+          "recall": 0.8105065666041276,
+          "f1-score": 0.7985212569316081,
+          "support": 533.0
+        },
+        "accuracy": 0.9227963525835866,
+        "macro avg": {
+          "precision": 0.8688629016394247,
+          "recall": 0.9129143136168117,
+          "f1-score": 0.8825151822663602,
+          "support": 3290.0
+        },
+        "weighted avg": {
+          "precision": 0.9344083781439184,
+          "recall": 0.9227963525835866,
+          "f1-score": 0.9256694961827155,
+          "support": 3290.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1080,
+          7,
+          2,
+          0,
+          16
+        ],
+        [
+          2,
+          597,
+          21,
+          0,
+          94
+        ],
+        [
+          0,
+          4,
+          162,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          765,
+          1
+        ],
+        [
+          3,
+          14,
+          84,
+          0,
+          432
+        ]
+      ]
+    },
+    "shared_mc_ft_crop_head": {
+      "classification_report": {
+        "Cocoa": {
+          "precision": 0.992773261065944,
+          "recall": 0.9945701357466064,
+          "f1-score": 0.9936708860759493,
+          "support": 1105.0
+        },
+        "Cotton": {
+          "precision": 0.9739010989010989,
+          "recall": 0.9929971988795518,
+          "f1-score": 0.9833564493758669,
+          "support": 714.0
+        },
+        "Potato": {
+          "precision": 0.8764705882352941,
+          "recall": 0.8662790697674418,
+          "f1-score": 0.8713450292397661,
+          "support": 172.0
+        },
+        "Rice": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 766.0
+        },
+        "Tomato": {
+          "precision": 0.9576107899807321,
+          "recall": 0.9324577861163227,
+          "f1-score": 0.9448669201520913,
+          "support": 533.0
+        },
+        "accuracy": 0.9787234042553191,
+        "macro avg": {
+          "precision": 0.9601511476366138,
+          "recall": 0.9572608381019846,
+          "f1-score": 0.9586478569687348,
+          "support": 3290.0
+        },
+        "weighted avg": {
+          "precision": 0.9785833830788612,
+          "recall": 0.9787234042553191,
+          "f1-score": 0.9786043305284491,
+          "support": 3290.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1099,
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          2,
+          709,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          7,
+          149,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          0,
+          766,
+          0
+        ],
+        [
+          6,
+          9,
+          21,
+          0,
+          497
+        ]
+      ]
+    }
+  }
+}

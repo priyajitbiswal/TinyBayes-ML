@@ -1,0 +1,276 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "cpu_count_logical": 16,
+    "python": "3.13.15",
+    "torch": "2.14.1+cpu",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.30.0",
+    "numpy": "2.5.3",
+    "ort_providers": [
+      "CPUExecutionProvider"
+    ],
+    "seed": 42,
+    "warmup_runs": 20,
+    "head_repeats": 50,
+    "e2e_repeats": 3
+  },
+  "accuracy_check_200_images": {
+    "built_in_crop_head_acc_pct": 90.0,
+    "jacobi_dmr_crop_id_acc_pct": 88.5
+  },
+  "size_comparison": [
+    {
+      "Component": "Shared MobileNetV3-Small Backbone ONLY (FP32 ONNX)",
+      "Bytes": 3717032,
+      "KB (1024)": 3629.91,
+      "MiB (1024^2)": 3.545,
+      "Params": 927008
+    },
+    {
+      "Component": "Backbone + Built-in Crop Head (crop_logits only, FP32 ONNX)",
+      "Bytes": 6105540,
+      "KB (1024)": 5962.44,
+      "MiB (1024^2)": 5.823,
+      "Params": 1522981
+    },
+    {
+      "Component": "Dual-Output ONNX: Backbone + Crop Head (features + crop_logits)",
+      "Bytes": 6105526,
+      "KB (1024)": 5962.43,
+      "MiB (1024^2)": 5.823,
+      "Params": 1522981
+    },
+    {
+      "Component": "Incremental Built-in Crop Head (ONNX delta vs. backbone alone)",
+      "Bytes": 2388508,
+      "KB (1024)": 2332.53,
+      "MiB (1024^2)": 2.278,
+      "Params": 595973
+    },
+    {
+      "Component": "Standalone Built-in Crop Head ONLY (crop_head_only.onnx)",
+      "Bytes": 2384520,
+      "KB (1024)": 2328.63,
+      "MiB (1024^2)": 2.274,
+      "Params": 595973
+    },
+    {
+      "Component": "Jacobi-DMR Crop Identifier (formatted JSON, 5x576)",
+      "Bytes": 76126,
+      "KB (1024)": 74.34,
+      "MiB (1024^2)": 0.073,
+      "Params": 2880
+    },
+    {
+      "Component": "Jacobi-DMR Crop Identifier (minified JSON, 5x576)",
+      "Bytes": 58799,
+      "KB (1024)": 57.42,
+      "MiB (1024^2)": 0.056,
+      "Params": 2880
+    },
+    {
+      "Component": "Jacobi-DMR Crop Identifier (raw FP32 binary, 5x576)",
+      "Bytes": 11520,
+      "KB (1024)": 11.25,
+      "MiB (1024^2)": 0.011,
+      "Params": 2880
+    },
+    {
+      "Component": "Jacobi-DMR Disease Classifier (all 5 crops / 27 cls, formatted JSON)",
+      "Bytes": 438847,
+      "KB (1024)": 428.56,
+      "MiB (1024^2)": 0.419,
+      "Params": 15552
+    },
+    {
+      "Component": "Jacobi-DMR Disease Classifier (all 5 crops / 27 cls, raw FP32)",
+      "Bytes": 62208,
+      "KB (1024)": 60.75,
+      "MiB (1024^2)": 0.059,
+      "Params": 15552
+    },
+    {
+      "Component": "Pipeline A Total (Backbone + Jacobi Crop-ID + Jacobi Disease, JSON)",
+      "Bytes": 4232005,
+      "KB (1024)": 4132.82,
+      "MiB (1024^2)": 4.036,
+      "Params": 945440
+    },
+    {
+      "Component": "Pipeline B Total (Dual ONNX w/ Built-in Crop Head + Jacobi Disease)",
+      "Bytes": 6544373,
+      "KB (1024)": 6390.99,
+      "MiB (1024^2)": 6.241,
+      "Params": 1538533
+    }
+  ],
+  "runtime_comparison": [
+    {
+      "Benchmark": "Image Preprocessing (decode + 224x224 bilinear + norm)",
+      "Preprocessing Included": "Only preproc",
+      "Timed Calls": 200,
+      "Mean (ms/img)": 32.3642,
+      "Median (ms/img)": 9.1754,
+      "Std (ms)": 56.3049,
+      "P95 (ms/img)": 185.9207
+    },
+    {
+      "Benchmark": "HEAD-ONLY: Jacobi-DMR Crop Identifier (NumPy)",
+      "Preprocessing Included": "No",
+      "Timed Calls": 10000,
+      "Mean (ms/img)": 0.0086,
+      "Median (ms/img)": 0.0085,
+      "Std (ms)": 0.0021,
+      "P95 (ms/img)": 0.0093
+    },
+    {
+      "Benchmark": "HEAD-ONLY: Built-in Crop Head (ONNX Runtime)",
+      "Preprocessing Included": "No",
+      "Timed Calls": 10000,
+      "Mean (ms/img)": 0.1358,
+      "Median (ms/img)": 0.0857,
+      "Std (ms)": 1.0978,
+      "P95 (ms/img)": 0.1962
+    },
+    {
+      "Benchmark": "HEAD-ONLY: Jacobi-DMR Disease Head (avg, 5 crops)",
+      "Preprocessing Included": "No",
+      "Timed Calls": 10000,
+      "Mean (ms/img)": 0.0237,
+      "Median (ms/img)": 0.0157,
+      "Std (ms)": 0.6242,
+      "P95 (ms/img)": 0.0222
+    },
+    {
+      "Benchmark": "Backbone ONLY (MobileNetV3-Small ONNX, 576-dim)",
+      "Preprocessing Included": "No",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 4.8968,
+      "Median (ms/img)": 4.3593,
+      "Std (ms)": 2.05,
+      "P95 (ms/img)": 7.921
+    },
+    {
+      "Benchmark": "E2E Crop-ID: Backbone + Jacobi-DMR",
+      "Preprocessing Included": "No",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 4.968,
+      "Median (ms/img)": 3.7759,
+      "Std (ms)": 5.9009,
+      "P95 (ms/img)": 6.3811
+    },
+    {
+      "Benchmark": "E2E Crop-ID: Backbone + Built-in Crop Head",
+      "Preprocessing Included": "No",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 4.2969,
+      "Median (ms/img)": 4.0863,
+      "Std (ms)": 0.81,
+      "P95 (ms/img)": 5.8738
+    },
+    {
+      "Benchmark": "E2E Crop-ID: Backbone + Jacobi-DMR",
+      "Preprocessing Included": "Yes (+mean preproc)",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 37.3322,
+      "Median (ms/img)": 12.9513,
+      "Std (ms)": 5.9009,
+      "P95 (ms/img)": 192.3018
+    },
+    {
+      "Benchmark": "E2E Crop-ID: Backbone + Built-in Crop Head",
+      "Preprocessing Included": "Yes (+mean preproc)",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 36.6611,
+      "Median (ms/img)": 13.2617,
+      "Std (ms)": 0.81,
+      "P95 (ms/img)": 191.7945
+    },
+    {
+      "Benchmark": "FULL Pipeline A: Backbone + Jacobi Crop-ID + Jacobi Disease",
+      "Preprocessing Included": "No",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 3.9116,
+      "Median (ms/img)": 3.8443,
+      "Std (ms)": 0.63,
+      "P95 (ms/img)": 5.0211
+    },
+    {
+      "Benchmark": "FULL Pipeline B: Dual ONNX (Crop Head) + Jacobi Disease",
+      "Preprocessing Included": "No",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 4.7305,
+      "Median (ms/img)": 3.8122,
+      "Std (ms)": 4.5348,
+      "P95 (ms/img)": 7.0724
+    },
+    {
+      "Benchmark": "FULL Pipeline A: Backbone + Jacobi Crop-ID + Jacobi Disease",
+      "Preprocessing Included": "Yes (+mean preproc)",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 36.2758,
+      "Median (ms/img)": 13.0197,
+      "Std (ms)": 0.63,
+      "P95 (ms/img)": 190.9418
+    },
+    {
+      "Benchmark": "FULL Pipeline B: Dual ONNX (Crop Head) + Jacobi Disease",
+      "Preprocessing Included": "Yes (+mean preproc)",
+      "Timed Calls": 600,
+      "Mean (ms/img)": 37.0947,
+      "Median (ms/img)": 12.9876,
+      "Std (ms)": 4.5348,
+      "P95 (ms/img)": 192.9931
+    }
+  ],
+  "per_crop_disease_head_runtime": [
+    {
+      "Crop": "Cocoa",
+      "Classes": 3,
+      "Timed Calls": 2000,
+      "Mean (ms)": 0.04725,
+      "Median (ms)": 0.0143,
+      "P95 (ms)": 0.0195
+    },
+    {
+      "Crop": "Cotton",
+      "Classes": 7,
+      "Timed Calls": 2000,
+      "Mean (ms)": 0.01671,
+      "Median (ms)": 0.0159,
+      "P95 (ms)": 0.0232
+    },
+    {
+      "Crop": "Potato",
+      "Classes": 3,
+      "Timed Calls": 2000,
+      "Mean (ms)": 0.01751,
+      "Median (ms)": 0.0188,
+      "P95 (ms)": 0.0207
+    },
+    {
+      "Crop": "Rice",
+      "Classes": 6,
+      "Timed Calls": 2000,
+      "Mean (ms)": 0.01964,
+      "Median (ms)": 0.0208,
+      "P95 (ms)": 0.0233
+    },
+    {
+      "Crop": "Tomato",
+      "Classes": 8,
+      "Timed Calls": 2000,
+      "Mean (ms)": 0.01728,
+      "Median (ms)": 0.0145,
+      "P95 (ms)": 0.0211
+    }
+  ],
+  "ratios": {
+    "head_only_onnx_vs_jacobi_speed_ratio": 15.72825560855997,
+    "head_delta_vs_jacobi_json_size_ratio": 31.37571920237501,
+    "head_delta_vs_jacobi_fp32_size_ratio": 207.3357638888889,
+    "e2e_crop_id_overhead_ms": -0.6711083331416976
+  }
+}

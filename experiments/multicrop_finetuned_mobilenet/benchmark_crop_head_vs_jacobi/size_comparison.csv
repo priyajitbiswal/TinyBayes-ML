@@ -1,0 +1,13 @@
+Component,Bytes,KB (1024),MiB (1024^2),Params
+Shared MobileNetV3-Small Backbone ONLY (FP32 ONNX),3717032,3629.91,3.545,927008
+"Backbone + Built-in Crop Head (crop_logits only, FP32 ONNX)",6105540,5962.44,5.823,1522981
+Dual-Output ONNX: Backbone + Crop Head (features + crop_logits),6105526,5962.43,5.823,1522981
+Incremental Built-in Crop Head (ONNX delta vs. backbone alone),2388508,2332.53,2.278,595973
+Standalone Built-in Crop Head ONLY (crop_head_only.onnx),2384520,2328.63,2.274,595973
+"Jacobi-DMR Crop Identifier (formatted JSON, 5x576)",76126,74.34,0.073,2880
+"Jacobi-DMR Crop Identifier (minified JSON, 5x576)",58799,57.42,0.056,2880
+"Jacobi-DMR Crop Identifier (raw FP32 binary, 5x576)",11520,11.25,0.011,2880
+"Jacobi-DMR Disease Classifier (all 5 crops / 27 cls, formatted JSON)",438847,428.56,0.419,15552
+"Jacobi-DMR Disease Classifier (all 5 crops / 27 cls, raw FP32)",62208,60.75,0.059,15552
+"Pipeline A Total (Backbone + Jacobi Crop-ID + Jacobi Disease, JSON)",4232005,4132.82,4.036,945440
+Pipeline B Total (Dual ONNX w/ Built-in Crop Head + Jacobi Disease),6544373,6390.99,6.241,1538533
